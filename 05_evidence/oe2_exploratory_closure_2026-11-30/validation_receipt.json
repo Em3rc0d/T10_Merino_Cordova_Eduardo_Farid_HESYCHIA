@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "checks": {
+    "per_scene_sha256": true,
+    "checkpoint_sha256": true,
+    "seed61_validation_selection": true,
+    "eligible_scene_count_48": true,
+    "three_methods_per_scene": true,
+    "identical_mixture_hash_per_scene": true,
+    "no_training_or_tuning": true
+  },
+  "outputs": {
+    "oe2_by_scene.csv": "2f8aa213816cf8fe23bb3ff1994d8b40a375b826dee005297ad0135d274809d8",
+    "oe2_summary.json": "42d3b501550e9e201cef71e2cf8a206c6089b301a13d6b360ba55f399113f20f"
+  }
+}

@@ -1,4 +1,4 @@
-# Cierre de tesis: evidencia y pendientes al 29/11/2026
+# Cierre de tesis: evidencia y pendientes al 30/11/2026
 
 Este corte actualiza lo que existe. No declara alcanzada H1, no abre un test nuevo y no cambia el título institucional.
 
@@ -11,9 +11,9 @@ Este corte actualiza lo que existe. No declara alcanzada H1, no abre un test nue
 | Concordancia de la decisión | 62/62 acuerdos, etiquetas constantes, κ no estimable | Se reporta el resultado matemático real, sin asignar κ=1 ni tratarlo como un requisito explícito del profesor. |
 | Coherencia de anotación | 29 desacuerdos de voz, 7 de alarma; 44 alertas en 41 audios | Deben discutirse. Las alertas no reemplazan la escucha ni permiten inventar adjudicaciones. |
 | OE3 | 1 300 bloques Acer; p95 11,4765 ms; RTF 0,04202054 | Medición real de forward+gain offline. No es E2E físico. |
-| OE2 | Sin campaña confirmatoria CNN/DSP/Oracle documentada en este corte | Pendiente; la infraestructura y los resultados históricos no equivalen a ese contraste. |
+| OE2 | Cierre exploratorio reproducible sobre 48 escenas históricas: DSP, CNN seed61 y Oracle en las mismas mezclas | Cerrado como evaluación exploratoria, no confirmatoria. CNN: A_target mediana 2,529 dB, A_protected 1,127 dB, 1/48 cumple ambos criterios. |
 
-Fuentes y reproducción: [auditoría cerrada](../05_evidence/oe1_review_2026-11-29/README.md) y [benchmark Acer](../05_evidence/oe3_acer_2026-11-29/README.md).
+Fuentes y reproducción: [auditoría cerrada](../05_evidence/oe1_review_2026-11-29/README.md), [cierre OE2 exploratorio](../05_evidence/oe2_exploratory_closure_2026-11-30/README.md) y [benchmark Acer](../05_evidence/oe3_acer_2026-11-29/README.md).
 
 ## Qué pidió el profesor y qué añadió el protocolo
 
@@ -36,14 +36,19 @@ La decisión del tesista de cerrar la recolección queda aplicada al archivo des
 
 Actualizar metodología, resultados, discusión, matriz de observaciones y anexos con este corte. Sustituir la frase obsoleta «la auditoría no se ejecutó» por una descripción de la ejecución **con cobertura parcial y limitaciones**. No escribir «93 registros con doble revisión» ni «κ satisfactorio». Elegir y justificar documentalmente el uso exploratorio de estas anotaciones y su relación con el corpus procesado; conservar los registros originales.
 
-### 2. Resolver el contraste OE2 y su alcance
+### 2. Contraste OE2 cerrado y alcance congelado
 
-Falta el contraste acústico CNN frente a DSP en las mismas mezclas, acompañado por Oracle como referencia privilegiada, con los controles y métricas prometidos en el protocolo que finalmente se adopte. Conservar los resultados negativos previos y distinguir desarrollo, prueba histórica expuesta y confirmación independiente.
+OE2 queda cerrado como **evaluación exploratoria reproducible** del test histórico ya expuesto. No se abre una nueva cohorte ni se presenta el resultado como confirmatorio independiente. El protocolo de cierre se congeló antes del reanálisis y conserva CNN seed61, DSP causal y Oracle IRM sobre exactamente las mismas 48 escenas elegibles.
 
-- Si se mantiene la afirmación **confirmatoria**, siguen pendientes la cohorte independiente apropiada, el tratamiento de sus fuentes, la congelación previa y la ejecución única con los controles CP02/CP10 e inferencia pareada. El corte humano actual no autoriza automáticamente esa apertura. No se ejecutó aquí.
-- Si el cierre se limita a **evaluación exploratoria**, hay que ajustar la promesa metodológica y las conclusiones de manera explícita y académicamente aceptada. No se puede renombrar un test ya expuesto como confirmatorio ni omitir una exigencia explícita de contraste del asesor.
+Resultados principales:
+- DSP: mediana A_target = 0,972 dB; A_protected = 0,351 dB; 0/48 cumplen ambos criterios.
+- CNN seed61: mediana A_target = 2,529 dB; A_protected = 1,127 dB; 1/48 cumple ambos criterios.
+- Oracle IRM: mediana A_target = 9,748 dB; A_protected = 1,167 dB; 18/48 cumplen ambos criterios.
+- CNN frente a DSP: diferencia agrupada exploratoria de A_target = +1,201 dB, IC95 % percentil [0,520; 1,911]; diferencia de A_protected = +0,903 dB, IC95 % [0,603; 1,260].
 
-No es necesario que la CNN gane para terminar una investigación. Sí es necesario realizar y describir honestamente la comparación correspondiente al objetivo que se mantiene. «No alcanza el umbral» es un resultado válido.
+La CNN atenúa más el objetivo que el DSP, pero también incrementa la pérdida de la señal protegida y no satisface conjuntamente los umbrales predefinidos. Oracle se usa solo como referencia privilegiada de margen de mejora. SNR y PESQ no estaban preservados por escena en la evidencia histórica y no se fabricaron ni sustituyeron por otras métricas.
+
+El protocolo confirmatorio histórico permanece archivado como diseño no ejecutado bajo sus gates completos; no se reetiqueta el test expuesto como confirmatorio.
 
 ### 3. Unificar resultados y entregables
 
@@ -57,4 +62,4 @@ Verificar la firma de la declaración de IA; la copia disponible estaba preparad
 
 ## Decisión práctica
 
-El pendiente principal ya no es «conseguir más apoyos» ni «forzar un κ numérico». Es **cerrar el alcance metodológico de OE2, documentar las limitaciones de OE1 e integrar la evidencia real en la entrega**. La participación de los oyentes permanece terminada.
+La parte experimental queda cerrada en el alcance actual: OE1 con limitaciones explícitas, OE2 como evaluación exploratoria reproducible y OE3 como benchmark computacional M4 forward+gain offline. El pendiente principal pasa a ser **integrar esta evidencia real en la tesis y sincronizar Word, PDF, PI15, PPT, video, anexos y declaración de IA** antes del merge/tag final.
