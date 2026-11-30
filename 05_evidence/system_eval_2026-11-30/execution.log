@@ -1,0 +1,26 @@
+completed 1/288 scenes
+completed 21/288 scenes
+completed 41/288 scenes
+completed 61/288 scenes
+completed 81/288 scenes
+completed 101/288 scenes
+completed 121/288 scenes
+completed 141/288 scenes
+completed 161/288 scenes
+completed 181/288 scenes
+completed 201/288 scenes
+completed 221/288 scenes
+completed 241/288 scenes
+completed 261/288 scenes
+completed 281/288 scenes
+{
+  "status": "COMPLETE",
+  "scenes": 288,
+  "primary_decision": {
+    "target_superiority": false,
+    "voice_noninferiority": true,
+    "voice_margin_db": 1.0,
+    "rule": "target lower one-sided BCa95>0 AND protected upper two-sided BCa95<=1",
+    "joint_met": false
+  }
+}

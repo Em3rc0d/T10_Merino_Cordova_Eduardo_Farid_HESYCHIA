@@ -1,0 +1,19 @@
+{
+  "prepared_at_utc": "2026-11-30T13:13:52.880604+00:00",
+  "target_groups": 24,
+  "target_classes": [
+    "chainsaw",
+    "vacuum_cleaner"
+  ],
+  "speakers": 6,
+  "registry_sha256": {
+    "05_evidence/m4_sci_real_2026-10-27/registry.json": "158420a9925c5a66c5c10a3a87c5fdb9ee6ac68f50283ca09d239b0c7ffc0d43",
+    "05_evidence/m4_sci_real_2026-10-27/v2/registry.json": "158420a9925c5a66c5c10a3a87c5fdb9ee6ac68f50283ca09d239b0c7ffc0d43"
+  },
+  "source_id_overlap": 0,
+  "declared_uploader_overlap": 0,
+  "speaker_id_overlap": 0,
+  "scope": "Exact identifiers and normalized PCM; near-duplicate independence and purity not certified",
+  "model_inference_executed": false,
+  "status": "PREPARED_NOT_OPENED"
+}

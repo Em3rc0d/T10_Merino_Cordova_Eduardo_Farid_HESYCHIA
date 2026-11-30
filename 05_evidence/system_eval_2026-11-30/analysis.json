@@ -1,0 +1,304 @@
+{
+  "schema": "hesychia.amended-system-analysis.v1",
+  "scene_count": 288,
+  "source_group_count": 24,
+  "speaker_group_count": 6,
+  "paired_mix_sha256_verified": true,
+  "estimands": {
+    "cnn_minus_dsp_target_db": {
+      "mean": -4.395685179670393,
+      "cluster_count": 24,
+      "n_boot": 10000,
+      "seed": 20261117,
+      "percentile_ci95": [
+        -4.974700842292825,
+        -3.823036428212066
+      ],
+      "percentile_one_sided95": {
+        "lower": -4.876611488279626,
+        "upper": -3.9138878316709786
+      },
+      "bca_ci95": [
+        -5.000901025618664,
+        -3.8471407454845465
+      ],
+      "bca_one_sided95": {
+        "lower": -4.895981368021877,
+        "upper": -3.931147495106336
+      },
+      "bca_diagnostics": {
+        "two_sided_low": {
+          "z0": -0.013536206042278412,
+          "acceleration": -0.013102144358853509,
+          "adjusted_alpha": 0.020704071950957203
+        },
+        "two_sided_high": {
+          "z0": -0.013536206042278412,
+          "acceleration": -0.013102144358853509,
+          "adjusted_alpha": 0.970250465006587
+        },
+        "one_sided_low": {
+          "z0": -0.013536206042278412,
+          "acceleration": -0.013102144358853509,
+          "adjusted_alpha": 0.04374764622398732
+        },
+        "one_sided_high": {
+          "z0": -0.013536206042278412,
+          "acceleration": -0.013102144358853509,
+          "adjusted_alpha": 0.943362563862318
+        }
+      }
+    },
+    "cnn_minus_dsp_protected_loss_db": {
+      "mean": -5.055333446779532,
+      "cluster_count": 24,
+      "n_boot": 10000,
+      "seed": 20261118,
+      "percentile_ci95": [
+        -5.298785210219154,
+        -4.773503662939739
+      ],
+      "percentile_one_sided95": {
+        "lower": -5.264290112330922,
+        "upper": -4.82243969540469
+      },
+      "bca_ci95": [
+        -5.273824041466971,
+        -4.730292874759254
+      ],
+      "bca_one_sided95": {
+        "lower": -5.2441389612186295,
+        "upper": -4.790861255546547
+      },
+      "bca_diagnostics": {
+        "two_sided_low": {
+          "z0": 0.04061854447905143,
+          "acceleration": 0.04180827524464289,
+          "adjusted_alpha": 0.04126857981327067
+        },
+        "two_sided_high": {
+          "z0": 0.04061854447905143,
+          "acceleration": 0.04180827524464289,
+          "adjusted_alpha": 0.986919207920654
+        },
+        "one_sided_low": {
+          "z0": 0.04061854447905143,
+          "acceleration": 0.04180827524464289,
+          "adjusted_alpha": 0.07176339048770387
+        },
+        "one_sided_high": {
+          "z0": 0.04061854447905143,
+          "acceleration": 0.04180827524464289,
+          "adjusted_alpha": 0.96812069885516
+        }
+      }
+    }
+  },
+  "speaker_cluster_sensitivity": {
+    "target_by_speaker": {
+      "mean": -4.395685179670393,
+      "cluster_count": 6,
+      "n_boot": 10000,
+      "seed": 20261119,
+      "percentile_ci95": [
+        -4.607954585125149,
+        -4.2052787668081315
+      ],
+      "percentile_one_sided95": {
+        "lower": -4.571837618675161,
+        "upper": -4.231423268007721
+      },
+      "bca_ci95": [
+        -4.61912052758803,
+        -4.219532740665624
+      ],
+      "bca_one_sided95": {
+        "lower": -4.583003561138042,
+        "upper": -4.244228072106782
+      },
+      "bca_diagnostics": {
+        "two_sided_low": {
+          "z0": -0.02983330127899372,
+          "acceleration": -0.035396054775134286,
+          "adjusted_alpha": 0.014988572187350106
+        },
+        "two_sided_high": {
+          "z0": -0.02983330127899372,
+          "acceleration": -0.035396054775134286,
+          "adjusted_alpha": 0.9622048145100685
+        },
+        "one_sided_low": {
+          "z0": -0.02983330127899372,
+          "acceleration": -0.035396054775134286,
+          "adjusted_alpha": 0.035144289906041654
+        },
+        "one_sided_high": {
+          "z0": -0.02983330127899372,
+          "acceleration": -0.035396054775134286,
+          "adjusted_alpha": 0.9329146826896895
+        }
+      }
+    },
+    "protected_by_speaker": {
+      "mean": -5.055333446779532,
+      "cluster_count": 6,
+      "n_boot": 10000,
+      "seed": 20261120,
+      "percentile_ci95": [
+        -5.220902396147504,
+        -4.891377026825594
+      ],
+      "percentile_one_sided95": {
+        "lower": -5.196325558376454,
+        "upper": -4.9175817393487655
+      },
+      "bca_ci95": [
+        -5.229029346211955,
+        -4.901206368267741
+      ],
+      "bca_one_sided95": {
+        "lower": -5.204452508440904,
+        "upper": -4.924220552593234
+      },
+      "bca_diagnostics": {
+        "two_sided_low": {
+          "z0": -0.04739300996743066,
+          "acceleration": -0.006336735058912938,
+          "adjusted_alpha": 0.018734683360299355
+        },
+        "two_sided_high": {
+          "z0": -0.04739300996743066,
+          "acceleration": -0.006336735058912938,
+          "adjusted_alpha": 0.967282620559841
+        },
+        "one_sided_low": {
+          "z0": -0.04739300996743066,
+          "acceleration": -0.006336735058912938,
+          "adjusted_alpha": 0.0393752140023737
+        },
+        "one_sided_high": {
+          "z0": -0.04739300996743066,
+          "acceleration": -0.006336735058912938,
+          "adjusted_alpha": 0.9374924388281886
+        }
+      }
+    }
+  },
+  "method_means": {
+    "CNN": {
+      "a_target_db_mean": 1.3524156074143792,
+      "a_protected_db_mean": 0.7168122207985078,
+      "both_ok_6_1": 0,
+      "n": 288,
+      "si_sdri_protected_db_mean": 0.5187456923280749,
+      "si_sdri_protected_db_n": 288,
+      "snr_protected_vs_target_db_mean": 0.7060015794628001,
+      "snr_protected_vs_target_db_n": 288,
+      "snr_improvement_db_mean": 0.6356033866158712,
+      "snr_improvement_db_n": 288,
+      "stoi_protected_mean": 0.993421678611103,
+      "stoi_protected_n": 288,
+      "a_target_db_median": 0.8769943213353956,
+      "a_protected_db_median": 0.44322849759230476,
+      "si_sdri_protected_db_median": 0.3269588031354318,
+      "stoi_output_full_median": 0.7606811648464777,
+      "stoi_output_full_mean": 0.753558714630429,
+      "stoi_input_full_median": 0.760435365596055,
+      "stoi_input_full_mean": 0.7528234832867712,
+      "stoi_delta_full_median": 0.0006546474514549372,
+      "stoi_delta_full_mean": 0.000735231343657889
+    },
+    "DSP": {
+      "a_target_db_mean": 5.7481007870847725,
+      "a_protected_db_mean": 5.772145667578038,
+      "both_ok_6_1": 0,
+      "n": 288,
+      "si_sdri_protected_db_mean": -0.5318050262945604,
+      "si_sdri_protected_db_n": 288,
+      "snr_protected_vs_target_db_mean": 0.04635331235366231,
+      "snr_protected_vs_target_db_n": 288,
+      "snr_improvement_db_mean": -0.024044880493266522,
+      "snr_improvement_db_n": 288,
+      "stoi_protected_mean": 0.9960635879725809,
+      "stoi_protected_n": 288,
+      "a_target_db_median": 5.238389686563279,
+      "a_protected_db_median": 5.836142604160236,
+      "si_sdri_protected_db_median": -0.7344998193623926,
+      "stoi_output_full_median": 0.7583265831664739,
+      "stoi_output_full_mean": 0.7493984391126065,
+      "stoi_input_full_median": 0.760435365596055,
+      "stoi_input_full_mean": 0.7528234832867712,
+      "stoi_delta_full_median": -0.0034571696381647254,
+      "stoi_delta_full_mean": -0.003425044174164558
+    },
+    "ORACLE": {
+      "a_target_db_mean": 10.519386133177882,
+      "a_protected_db_mean": 1.231864226684822,
+      "both_ok_6_1": 101,
+      "n": 288,
+      "si_sdri_protected_db_mean": 8.498276266280719,
+      "si_sdri_protected_db_n": 288,
+      "snr_protected_vs_target_db_mean": 9.357920099339989,
+      "snr_protected_vs_target_db_n": 288,
+      "snr_improvement_db_mean": 9.287521906493062,
+      "snr_improvement_db_n": 288,
+      "stoi_protected_mean": 0.9870983450027307,
+      "stoi_protected_n": 288,
+      "a_target_db_median": 10.664806227000316,
+      "a_protected_db_median": 1.144862238326497,
+      "si_sdri_protected_db_median": 8.525700277526386,
+      "stoi_output_full_median": 0.8817880533193474,
+      "stoi_output_full_mean": 0.8732324025050744,
+      "stoi_input_full_median": 0.760435365596055,
+      "stoi_input_full_mean": 0.7528234832867712,
+      "stoi_delta_full_median": 0.11815527479293597,
+      "stoi_delta_full_mean": 0.1204089192183033
+    }
+  },
+  "notes": [
+    "Primary resampling unit: source_group; all scenes in sampled groups remain together.",
+    "BCa and percentile intervals are both reported; the historical helper uses one-sided 95% BCa bounds; amended primary voice criterion uses two-sided upper bound.",
+    "Oracle is a privileged reference and is not part of the CNN-vs-DSP hypothesis test.",
+    "Historical both_ok 6/1 dB is descriptive only.",
+    "SNR, SI-SDRi, STOI and optional PESQ are supplemental/descriptive and do not alter the pre-specified H1/H0 decision."
+  ],
+  "scope": "External technical system evaluation with dataset-labelled pseudo-stems; not original confirmatory protocol",
+  "original_helper_decision_unilateral_voice": {
+    "target_superiority": false,
+    "voice_noninferiority": true,
+    "voice_margin_db": 1.0,
+    "decision_code": "H1_NOT_SUPPORTED_NO_TARGET_ADVANTAGE",
+    "interpretation": "No confirmatory target-attenuation advantage over DSP; protected speech is non-inferior."
+  },
+  "primary_decision": {
+    "target_superiority": false,
+    "voice_noninferiority": true,
+    "voice_margin_db": 1.0,
+    "rule": "target lower one-sided BCa95>0 AND protected upper two-sided BCa95<=1",
+    "joint_met": false
+  },
+  "crossed_sensitivity": {
+    "method": "independent factor (pigeonhole) percentile bootstrap; approximate crossed sensitivity",
+    "n_boot": 10000,
+    "seed": 20261130,
+    "source_groups": 24,
+    "speaker_groups": 6,
+    "target": {
+      "mean": -4.3956851796703935,
+      "ci95": [
+        -5.00306999412992,
+        -3.7918145519864117
+      ],
+      "one_sided95_lower": -4.904473708871678
+    },
+    "protected": {
+      "mean": -5.055333446779531,
+      "ci95": [
+        -5.380359591830633,
+        -4.666575334974892
+      ]
+    },
+    "joint_criterion_met": false
+  },
+  "robust_joint_met": false
+}
