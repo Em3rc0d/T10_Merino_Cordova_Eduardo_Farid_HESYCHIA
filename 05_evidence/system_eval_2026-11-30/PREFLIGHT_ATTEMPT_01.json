@@ -1,0 +1,9 @@
+{
+  "status": "STOPPED_BEFORE_INFERENCE",
+  "speech_rms_dbfs": -26,
+  "max_peak": 1.0934453010559082,
+  "scenes_over_098": 1,
+  "external_inference_executed": false,
+  "freeze_created": false,
+  "reason": "PREDEFINED_PEAK_LIMIT"
+}

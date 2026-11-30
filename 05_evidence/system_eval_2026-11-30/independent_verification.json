@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "checks": {
+    "288_scenes_864_rows": true,
+    "three_methods_each_scene": true,
+    "same_actual_and_frozen_mix": true,
+    "all_frozen_inputs_unchanged": true,
+    "all_original_run_outputs_unchanged": true,
+    "independent_medians_and_counts": true,
+    "no_external_human_reviews_fabricated": true
+  },
+  "scope": "Post-run integrity checks only; no inference rerun",
+  "run_manifest_sha256": "5af79c873f1381e61a3d803b35d8b5205a637562788ac8474fe33b0a779d50e8"
+}

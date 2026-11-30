@@ -1,0 +1,42 @@
+{
+  "status": "COMPLETE_DO_NOT_TUNE",
+  "scope": "External technical system evaluation with dataset-labelled pseudo-stems; not original confirmatory protocol",
+  "completed_at_utc": "2026-11-30T13:17:46.073686+00:00",
+  "freeze_sha256": "27d63a7fdb53433679d225792c5b04aa8893c592fe437c505df86de9cb9c8f87",
+  "checkpoint_sha256": "c0b34027fe1d4165b062f4145ca7173b3d547cedc39846e17298295e99fb1966",
+  "scene_count": 288,
+  "outputs": {
+    "analysis.json": "4a2d7fdacf68abf8eb20db507979dac8f3b09e913d3880b436b3a25ec1475e30",
+    "cp10_report.json": "41d6c161487355794e1ca18eb891fa6d1c5a1f6c97929c0907809b9facc4cc78",
+    "system_by_scene.csv": "1f28a80a65c60732f97ae5ca1e5d0e162a001781187b61eb962ce9d32594b6ba",
+    "cp02_report.json": "45b669dc9388783bd1f8829cba9d50d5a31f57fcd58f2fe92b04dcc3f26d2c2f",
+    "cp02_by_scene.csv": "140203e53a61d4f04241ef4bbafc5063e01603777da1bbe21a3321725a1c9225",
+    "examples/SYS_EXT_001_01_M3/DSP.wav": "ab6d0bf57a42bd38a001829ba0508eb13fe695bb29544f679bbd89116d08d768",
+    "examples/SYS_EXT_001_01_M3/ORACLE.wav": "45c5711cd6b8337329892572ebc666ef5de17584495a35fcf8103f71cc02f2c6",
+    "examples/SYS_EXT_001_01_M3/input.wav": "35dfe3a1ed441ef386afc781d0cb422ebb0ae16e971d70c0e8dc15e81724fc79",
+    "examples/SYS_EXT_001_01_M3/CNN.wav": "0648919271f0bd44453325f9982a3be2495604821949de27c9721c50f186ef0f",
+    "examples/SYS_EXT_001_01_M3/speech_reference.wav": "a56af6c40191e09cc20cb8709699d12be907be7fc965306921377931f3d0e3b6",
+    "examples/SYS_EXT_003_01_M3/DSP.wav": "dced2537d24a9a765ea1c4ffa9aa23c77840f09b115246f08f9313cb2b7aafa7",
+    "examples/SYS_EXT_003_01_M3/ORACLE.wav": "757e4cbb8902e2c023def0a54340f8b1b515af6e8a9c6fdfd04b08525dc65775",
+    "examples/SYS_EXT_003_01_M3/input.wav": "48b0ad695047a560b66d2040b10ac8627866d5baba4cfbae306f728701f33314",
+    "examples/SYS_EXT_003_01_M3/CNN.wav": "4e1d215643e2d0e1fc7ba549c8fb626c5c2cf9d5027701e38573013e2a22ca0a",
+    "examples/SYS_EXT_003_01_M3/speech_reference.wav": "a56af6c40191e09cc20cb8709699d12be907be7fc965306921377931f3d0e3b6"
+  },
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "soundfile": "0.14.0",
+    "threads": 4,
+    "pesq": "not installed before freeze; omitted"
+  },
+  "primary_decision": {
+    "target_superiority": false,
+    "voice_noninferiority": true,
+    "voice_margin_db": 1.0,
+    "rule": "target lower one-sided BCa95>0 AND protected upper two-sided BCa95<=1",
+    "joint_met": false
+  },
+  "cp02_criterion_met": false
+}

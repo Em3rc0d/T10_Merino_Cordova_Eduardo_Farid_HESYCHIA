@@ -1,0 +1,3448 @@
+{
+  "schema": "hesychia.amended-system-evaluation.v1",
+  "status": "FROZEN_NOT_OPENED",
+  "created_at_utc": "2026-11-30T13:15:16.435955+00:00",
+  "data_root": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130",
+  "checkpoint": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/models/m4_sci_real_candidate_v1/selected/candidate.pt",
+  "checkpoint_sha256": "c0b34027fe1d4165b062f4145ca7173b3d547cedc39846e17298295e99fb1966",
+  "files": [
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/speech/pcm/librispeech_test_clean_1089.wav",
+      "sha256": "bd7a2bae0fca4bdda83baee6d3eb5e0959494f9fa6055cf1122eef512f0a9201"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/speech/pcm/librispeech_test_clean_1221.wav",
+      "sha256": "9f51a40d6f7b8da144ecb8108f1dff061ab6acd0e21c77608ade9ae99a8af909"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/speech/pcm/librispeech_test_clean_2300.wav",
+      "sha256": "b17072ed01cf7d255517902a0831167cae288b057b8f7b37ea64d488aa8f2b3b"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/speech/pcm/librispeech_test_clean_4446.wav",
+      "sha256": "6f3210666a1f10db88a1938db18a1d65be35a62688392b84df657e3ba2953097"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/speech/pcm/librispeech_test_clean_4970.wav",
+      "sha256": "26a69158762d28688f6aa9a3c94f655ee67dfaa53ccff95df43005a47fab03aa"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/speech/pcm/librispeech_test_clean_6930.wav",
+      "sha256": "66eb6b472323423621ab1dba086f6b7502bfba838889b42974941fed78d1ea48"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/targets/pcm/fsd50k_dev_103301.wav",
+      "sha256": "1ec9467ed991bbe2ae5a4a25c843d3abdf199c3cbdea70675df9f35e677cfead"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/targets/pcm/fsd50k_dev_162405.wav",
+      "sha256": "bbadb3eee1fe73c3072a50d29e9753a462d929c9cffb0e57be0a2b79643aa864"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/targets/pcm/fsd50k_dev_16846.wav",
+      "sha256": "cd27978e83fabfc88517b71838945cb48cfdfba9c8790848c8f4ce08c5e1bfae"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/targets/pcm/fsd50k_dev_169136.wav",
+      "sha256": "32d78a314819725f76294e743474e6d5f15a0000de205cb9975c5081fa58a315"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/targets/pcm/fsd50k_dev_425588.wav",
+      "sha256": "ace6ab420466264a4d7e0d07f9596a6beb48afd766fbe5b01f8d4a2ffaef7edf"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/targets/pcm/fsd50k_dev_431739.wav",
+      "sha256": "df8aa3e55423e7aa55d930c69cb1d0f2fe266cb37b7d87bbe73016bbcfb4b3ef"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/targets/pcm/fsd50k_eval_135429.wav",
+      "sha256": "847c383901fc22abc82cdd7ba9484352291a3bb5156418773b92950660960ed2"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/targets/pcm/fsd50k_eval_154790.wav",
+      "sha256": "2c2e268ca6775e92942c57e7aa42fbd3120244c3d852bb1de20e0a2c4aa61c42"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/targets/pcm/fsd50k_eval_18341.wav",
+      "sha256": "e81a7679753d86b10c02a1d3e9f55c83e6de40c12f33abca1c5825b6f73c22f8"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/targets/pcm/fsd50k_eval_213567.wav",
+      "sha256": "2aaeef8cc38764a1d958d57bf0ec687970770323e6cb8034d0317a36f0e8fec8"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/targets/pcm/fsd50k_eval_249575.wav",
+      "sha256": "3f6582117752c487fe9217761b03d284f3f45328e9648655c8aac668964d84d6"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/targets/pcm/fsd50k_eval_266099.wav",
+      "sha256": "2d28f49fd865076c6c2a4e7cfb179a93d89194b79964dc1036734b4867c7de9c"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/targets/pcm/fsd50k_eval_328097.wav",
+      "sha256": "5c863935bd5ee4bbb1b3617d729504797dbab1596e852bdc60f663908eeaf284"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/targets/pcm/fsd50k_eval_328908.wav",
+      "sha256": "1b54ac101ddc3cf42c10b83043fc9ac2f9a3c89060e85c8fa76e52521d7f26cc"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/targets/pcm/fsd50k_eval_365578.wav",
+      "sha256": "501520a8aa0956d3c0b5932b65d5f05130d482f03d3e42539c697b5bb5d45daf"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/targets/pcm/fsd50k_eval_378655.wav",
+      "sha256": "229189ecc4e51e078d9040dbcc67c9fc948ee1a2e9a7aca09077d5b5298348e6"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/targets/pcm/fsd50k_eval_386774.wav",
+      "sha256": "3fb51f285b1f5020802909576ad5c43ae4264f1c96fa5b9cfc22173747129c21"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/targets/pcm/fsd50k_eval_389755.wav",
+      "sha256": "151873675a4225ec80b314f07acdc084f9cc67aafb035df8e0a01393e724a8e1"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/targets/pcm/fsd50k_eval_396463.wav",
+      "sha256": "0d2abc7781987c5c5497e2db3311b01139eb91b294f8929bebadc540527008aa"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/targets/pcm/fsd50k_eval_413550.wav",
+      "sha256": "4c5f0224d124622a02c223c5ef390db08402c00c019acdfc4925dcb96bf2a5b1"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/targets/pcm/fsd50k_eval_48228.wav",
+      "sha256": "b2c5cbc63dda81f19c7270b0f6608d719d016e7c622a211f9899ff7de64434cb"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/targets/pcm/fsd50k_eval_65997.wav",
+      "sha256": "aec1a128cb0d70bf1b09edc819b82ebad3be3660428021cb67d9a570c4132d28"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/targets/pcm/fsd50k_eval_82416.wav",
+      "sha256": "c531bf857936d8eb87543f73a9b83ae17381e9ebaa924897f81a1fd37bd9e193"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/targets/pcm/fsd50k_eval_94284.wav",
+      "sha256": "b1b1535d2575305cbe469ad8734a6147ba2e217b7d034b33f2c0fff40debee5b"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/experiments/pi13_pi14/scripts/pi14_analysis_v2.py",
+      "sha256": "6c8e8f1d1980e93ff8957939cfbc772f69df4f07ac77ea91a94cbb95b04a9969"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/experiments/pi13_pi14/scripts/pi15_confirmatory_campaign.py",
+      "sha256": "f7988c918a71e1c255ac33ed95f712d349fad2224f8b2cd8c9c3965cb32ba976"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/experiments/pi13_pi14/scripts/system_eval_campaign.py",
+      "sha256": "2bc1e5986e1180430d14843a2ba891ecfdb7881c0b0a7d799820793350e41215"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/experiments/pi13_pi14/scripts/system_eval_prepare.py",
+      "sha256": "2600fd9adbed5ff787fbaabef24ba0b201a7c0f3ccb7d5199763043a8be6c397"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/models/m4_sci_real_candidate_v1/selected/candidate.pt",
+      "sha256": "c0b34027fe1d4165b062f4145ca7173b3d547cedc39846e17298295e99fb1966"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/src/dsp_class_template.py",
+      "sha256": "d06eb9156da36af8f766896b86e14895cee32767066c2b18db626cde50a8eead"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/src/m4_scientific/__init__.py",
+      "sha256": "f61e0c9e0c3a5c714710f7caa88b1c6d5ce2347b377665d76dde2fb1333da13c"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/src/m4_scientific/common.py",
+      "sha256": "162a86c4f163bfe8c1865988a6eb5c90e1ad7831b40cf4ff13e110561ddfca8d"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/src/m4_scientific/corpus.py",
+      "sha256": "dff0f1afa197da28a962790477c4966237cfe5a76f13e0fb124066cebb47d189"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/src/m4_scientific/counterfactual.py",
+      "sha256": "7e5ff744bb6faec835e3f591f33078898d36718ae2ea1c949c8523f00f43fe1b"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/src/m4_scientific/evaluation.py",
+      "sha256": "bc9feb4e1ea7fee85d62f1dac674fc9c8e52db39703f39a616f8eead7ea842f5"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/src/m4_scientific/events.py",
+      "sha256": "dc1c899db1da6438e51f6b20201e7ada4b6f690f50ab661a569dd3e9c438727a"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/src/m4_scientific/inference.py",
+      "sha256": "07fcfacfc42121a3ec5ed2839218cea1cc8483db5f34752f2cba650c66943ef2"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/src/m4_scientific/model.py",
+      "sha256": "228afa2b0cfc1145fc0d2583659c52ee6361c28a380b8dd5ef3b499e193ad3f0"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/src/m4_scientific/policy.py",
+      "sha256": "62ab51a4b0c00a5d2cfddef09f30230908c7957007885b38ca9320af47be2ff5"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/src/m4_scientific/reproduction.py",
+      "sha256": "295ec20fd33994c186539f96dc14df35975ee82dfaa34cf77388a597c53bbec0"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/src/m4_scientific/scenes.py",
+      "sha256": "30f213a4542960c081f485dfc3fadc6b77156f1ee07cd0d7eb8bc526b65ec75f"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/src/m4_scientific/training.py",
+      "sha256": "f07b9952881b423912692d8904bb8f333662ae8eba67fa794fc4e6e17a29bb74"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/src/m4_scientific/v2_objective.py",
+      "sha256": "e99ec91ea7524be6be4bcbce3cfa36ec91c2527b0ad3e08c4a7c0a9628070e11"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/src/m4_scientific/validation.py",
+      "sha256": "75bf2947dfe5b0e63575e0c1c5bbf3934f1148c9d239e5278b215ada2f4fffab"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/05_evidence/m4_sci_real_2026-10-27/registry.json",
+      "sha256": "158420a9925c5a66c5c10a3a87c5fdb9ee6ac68f50283ca09d239b0c7ffc0d43"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/05_evidence/m4_sci_real_2026-10-27/v2/registry.json",
+      "sha256": "158420a9925c5a66c5c10a3a87c5fdb9ee6ac68f50283ca09d239b0c7ffc0d43"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/05_evidence/oe1_review_2026-11-29/audit_summary.json",
+      "sha256": "e964cfe1d8ca7fdffe68717a9750d9a9eefaccc89a20e8737ec8775ba46a172b"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/docs/SYSTEM_EVALUATION_AMENDMENT_2026-11-30.md",
+      "sha256": "e5ccce7a93543ffdda9bcae9ebc624b619921d38a286efc6ab22a4d6ba5709d4"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/PREFLIGHT_ATTEMPT_01.json",
+      "sha256": "21ffb591a9bdc7dbbff91b6867f570c8035d3c3c7a767bfc84d290d20fad5088"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/PREPARATION_COMPLETE.json",
+      "sha256": "a3418bb9efda36bfbf75bd5e1f4890223445e3869bc26a910cba9014e785eec0"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/dsp_build_report.json",
+      "sha256": "1ef1ed3fdf6933f2a2a3dc3243931baa33b8e484c0a69ba8e7348efce0b2a7da"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/dsp_templates.npz",
+      "sha256": "984b37e9d458dfe314aa850aa61799bc4e853232a546ad4e0e259b9ab2ce1415"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/speech_archive_identity.json",
+      "sha256": "31a45d91e86834056044881b3e87f81913c43df5203cee13ee79c7aef07cab97"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/speech_manifest.csv",
+      "sha256": "d4d6465f3e4aa3d0fbb2d25e6a0fd4ea0b6d380871a1df6a2c31c0e74bfb9afe"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/target_candidate_disposition.csv",
+      "sha256": "dd1aa94197e4f733401eeec9b4822e1d03e1fa156cdaebc1c1e3c7b110c50416"
+    },
+    {
+      "path": "/workspace/scratch/57007569877b/hesychia/04_build/selective_audio_lab/data/system_eval_20261130/target_manifest.csv",
+      "sha256": "e66112288141b2043606d438d4b92e6800f8b2c596ee5e9b9d5f27fcb26ed275"
+    }
+  ],
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "soundfile": "0.14.0",
+    "threads": 4,
+    "pesq": "not installed before freeze; omitted"
+  },
+  "target_groups": 24,
+  "speaker_groups": 6,
+  "scenes": [
+    {
+      "scene_id": "SYS_EXT_001_01_M3",
+      "target_candidate_id": "fsd50k_dev_103301",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Flemur",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "900503c738da622acad32f4d5da8ff6270e1f4a4d330a80bdcf6330fc126c257"
+    },
+    {
+      "scene_id": "SYS_EXT_001_01_P3",
+      "target_candidate_id": "fsd50k_dev_103301",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Flemur",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "2bd2ab9917630cdb8deb7f513ce71c500dee1851346ed3629f36d91ea795ff0a"
+    },
+    {
+      "scene_id": "SYS_EXT_001_02_M3",
+      "target_candidate_id": "fsd50k_dev_103301",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Flemur",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "c1387e797fc2cca8048af9d8f4f919ade825b8a8cdab3bb816b13120b8656314"
+    },
+    {
+      "scene_id": "SYS_EXT_001_02_P3",
+      "target_candidate_id": "fsd50k_dev_103301",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Flemur",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "832c422ee04a12221304fabdf02ff0fafd23faffc6a16a70c662b9e48dff359f"
+    },
+    {
+      "scene_id": "SYS_EXT_001_03_M3",
+      "target_candidate_id": "fsd50k_dev_103301",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Flemur",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "6552f71f05f0fa8094a49c83ddbfae0ee9401c744ee12d7142cc84c3b5163c2c"
+    },
+    {
+      "scene_id": "SYS_EXT_001_03_P3",
+      "target_candidate_id": "fsd50k_dev_103301",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Flemur",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "8eac0b9758997939b66ea12ac2376af48791575d5dd0bc26f3e9e6a4e5ea75a2"
+    },
+    {
+      "scene_id": "SYS_EXT_001_04_M3",
+      "target_candidate_id": "fsd50k_dev_103301",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Flemur",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "afd386d51c237f2b1b442122d23e8a46bc717427d6a7d5098764463fa7c320f7"
+    },
+    {
+      "scene_id": "SYS_EXT_001_04_P3",
+      "target_candidate_id": "fsd50k_dev_103301",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Flemur",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "05bffc689140d1fc0c7a6c74a85ea7343d3bcda2a8a965d181f8f528dbd176ab"
+    },
+    {
+      "scene_id": "SYS_EXT_001_05_M3",
+      "target_candidate_id": "fsd50k_dev_103301",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Flemur",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "fa7809a60877e02591a33ecb0c83cfa40b2696edfb37d1eb7f1f84307e5c9dbe"
+    },
+    {
+      "scene_id": "SYS_EXT_001_05_P3",
+      "target_candidate_id": "fsd50k_dev_103301",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Flemur",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "e8c2a16d977f2ef2dc20730ac597c0da833095763d4d279b13198e108973c9e4"
+    },
+    {
+      "scene_id": "SYS_EXT_001_06_M3",
+      "target_candidate_id": "fsd50k_dev_103301",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Flemur",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "9192c1e16e91802a1dad63d8d3985c8a16068474cf1a9335f9bd3ebe986ddc0a"
+    },
+    {
+      "scene_id": "SYS_EXT_001_06_P3",
+      "target_candidate_id": "fsd50k_dev_103301",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Flemur",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "87f8c95e7e8a233de120ce65324e00cb505a2b14ada0295b19eb1d5689cab5de"
+    },
+    {
+      "scene_id": "SYS_EXT_002_01_M3",
+      "target_candidate_id": "fsd50k_dev_162405",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:qubodup",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "5da244295e080aa915ffa4e1d5736d8e647e3136373c73bb8db53f8d3515c558"
+    },
+    {
+      "scene_id": "SYS_EXT_002_01_P3",
+      "target_candidate_id": "fsd50k_dev_162405",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:qubodup",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "b0efe5595a05cc086d1efb3076f0273bcfa585e4bf50171b7b95036402a4cb43"
+    },
+    {
+      "scene_id": "SYS_EXT_002_02_M3",
+      "target_candidate_id": "fsd50k_dev_162405",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:qubodup",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "23c40f4a701f6e6d3bd0453c98a12a1ce1d4dae2bb7d5915c373e43d2e55cd2c"
+    },
+    {
+      "scene_id": "SYS_EXT_002_02_P3",
+      "target_candidate_id": "fsd50k_dev_162405",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:qubodup",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "215cc015a18fbce10fe43a7df16e5a3d2fd451ff85d32d12d61f877a3d848aa7"
+    },
+    {
+      "scene_id": "SYS_EXT_002_03_M3",
+      "target_candidate_id": "fsd50k_dev_162405",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:qubodup",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "deeb200cf4d1f9bd44483f2282f3ebcaa6fae43941abbc301f06d8bc1b085b2b"
+    },
+    {
+      "scene_id": "SYS_EXT_002_03_P3",
+      "target_candidate_id": "fsd50k_dev_162405",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:qubodup",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "761b6f1bdd43dc3da8ce527efea73aa10dacd5c0190dc77af60bca6fca355e78"
+    },
+    {
+      "scene_id": "SYS_EXT_002_04_M3",
+      "target_candidate_id": "fsd50k_dev_162405",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:qubodup",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "355e2ceec16f6d4e2af0e090db7f39636fe9c145b5c4255907a993eee5e215e9"
+    },
+    {
+      "scene_id": "SYS_EXT_002_04_P3",
+      "target_candidate_id": "fsd50k_dev_162405",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:qubodup",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "fc847270199d265e963280e6177697d0e6b11fc3288f9a8093c8273b5f619cf6"
+    },
+    {
+      "scene_id": "SYS_EXT_002_05_M3",
+      "target_candidate_id": "fsd50k_dev_162405",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:qubodup",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "07172effee6b4583e2569a3fd4923b2250cc6ccf696300e57be470f4eb2dbee9"
+    },
+    {
+      "scene_id": "SYS_EXT_002_05_P3",
+      "target_candidate_id": "fsd50k_dev_162405",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:qubodup",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "2bab6c05f817e7aa8c363572b02e647901ee3096cfb33a6fd27e898f7eabe381"
+    },
+    {
+      "scene_id": "SYS_EXT_002_06_M3",
+      "target_candidate_id": "fsd50k_dev_162405",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:qubodup",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "eb44be1b2f12c6c165803b5d2b09dcb5b633fe466cef6fb9faa744b249e23d1a"
+    },
+    {
+      "scene_id": "SYS_EXT_002_06_P3",
+      "target_candidate_id": "fsd50k_dev_162405",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:qubodup",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "8b0dd4ff30385d543079c6c15ce68d60b4dc86ef9c7c9462e493dacd6eab34a8"
+    },
+    {
+      "scene_id": "SYS_EXT_003_01_M3",
+      "target_candidate_id": "fsd50k_dev_16846",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:bjornredtail",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "5e7f35c8e3fdb85e6fde325b743ff4494ddbbb7c7885884c864c428335b72ff5"
+    },
+    {
+      "scene_id": "SYS_EXT_003_01_P3",
+      "target_candidate_id": "fsd50k_dev_16846",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:bjornredtail",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "1ca61fc81094345d8ddb7f68948913c3d0f9d6f14870220155b9e6a90073e11d"
+    },
+    {
+      "scene_id": "SYS_EXT_003_02_M3",
+      "target_candidate_id": "fsd50k_dev_16846",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:bjornredtail",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "e886dacc3237063f17cbbbda23e6aa9fb4c1deabff07aa9325bf59aee951dd9c"
+    },
+    {
+      "scene_id": "SYS_EXT_003_02_P3",
+      "target_candidate_id": "fsd50k_dev_16846",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:bjornredtail",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "98cf4f2726a39aef46c84290eac44c43f7c29c7ee243e80e858c8952b4121872"
+    },
+    {
+      "scene_id": "SYS_EXT_003_03_M3",
+      "target_candidate_id": "fsd50k_dev_16846",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:bjornredtail",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "b8aa40242d264972e03b7c7c2955c6552b55a859ccbb3688987ae75cd9bf717d"
+    },
+    {
+      "scene_id": "SYS_EXT_003_03_P3",
+      "target_candidate_id": "fsd50k_dev_16846",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:bjornredtail",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "a8672aefe4b9d2ea1164112d89ae5a01fadb31f115853f9ec115bd7a6a1c8d98"
+    },
+    {
+      "scene_id": "SYS_EXT_003_04_M3",
+      "target_candidate_id": "fsd50k_dev_16846",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:bjornredtail",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "29a567d48ed7a17c84a0850f4b4bdceaf732821b1a4e01fd1a576473fc0e451f"
+    },
+    {
+      "scene_id": "SYS_EXT_003_04_P3",
+      "target_candidate_id": "fsd50k_dev_16846",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:bjornredtail",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "45dc215b9a6666879e394800603537671d053a0ed40aed574640272cea0c98c4"
+    },
+    {
+      "scene_id": "SYS_EXT_003_05_M3",
+      "target_candidate_id": "fsd50k_dev_16846",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:bjornredtail",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "d99a2327161448dd259544508e70c427d9998d5c1274cac328a4e2e793cf8dce"
+    },
+    {
+      "scene_id": "SYS_EXT_003_05_P3",
+      "target_candidate_id": "fsd50k_dev_16846",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:bjornredtail",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "ade9b8c82097ac6a4d60badcc6c123b1f7b0dbf6911113e57e57d5744154a0ff"
+    },
+    {
+      "scene_id": "SYS_EXT_003_06_M3",
+      "target_candidate_id": "fsd50k_dev_16846",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:bjornredtail",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "0678cdd577b356f7f2c55705f4fc55f3b8ff255cea34aae5d0ac3dbf8d2fad5a"
+    },
+    {
+      "scene_id": "SYS_EXT_003_06_P3",
+      "target_candidate_id": "fsd50k_dev_16846",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:bjornredtail",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "15813ece461fde25b3e8b07a12c5a49b1d902931e98217c9e5d5d3a44dbefc23"
+    },
+    {
+      "scene_id": "SYS_EXT_004_01_M3",
+      "target_candidate_id": "fsd50k_dev_169136",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:TiAmIsTiAm",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "400d339ae2b558594b6f3ba97a72bb80eb5f1174ec7ad23abccd702bb8fec295"
+    },
+    {
+      "scene_id": "SYS_EXT_004_01_P3",
+      "target_candidate_id": "fsd50k_dev_169136",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:TiAmIsTiAm",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "796376d807f2b66e4a30003c6013857629ee1f05102d6796d5a095537159e44d"
+    },
+    {
+      "scene_id": "SYS_EXT_004_02_M3",
+      "target_candidate_id": "fsd50k_dev_169136",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:TiAmIsTiAm",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "189992f6b66085fab62dd668604a43a291fbe38c1789c2f61e746abe68a3cf6a"
+    },
+    {
+      "scene_id": "SYS_EXT_004_02_P3",
+      "target_candidate_id": "fsd50k_dev_169136",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:TiAmIsTiAm",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "48f4828cf34b7ae7a2336e1583f1b4020ec33483675c06c656ffa301d85bab04"
+    },
+    {
+      "scene_id": "SYS_EXT_004_03_M3",
+      "target_candidate_id": "fsd50k_dev_169136",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:TiAmIsTiAm",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "7344fc4b8a31cd59dbf41e892f91d71ec5de550886894dc034d9a4561e847bc1"
+    },
+    {
+      "scene_id": "SYS_EXT_004_03_P3",
+      "target_candidate_id": "fsd50k_dev_169136",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:TiAmIsTiAm",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "eebc01aaf7c3cd87788e645fbb4d4d86f9be4a842c52eb5949228358ff15b125"
+    },
+    {
+      "scene_id": "SYS_EXT_004_04_M3",
+      "target_candidate_id": "fsd50k_dev_169136",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:TiAmIsTiAm",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "9e06d057811e7a224b4b2e3957441abcf04e58a994debe40ce7b88c4d1306d2d"
+    },
+    {
+      "scene_id": "SYS_EXT_004_04_P3",
+      "target_candidate_id": "fsd50k_dev_169136",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:TiAmIsTiAm",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "e04a3f6669547c06872f50caf054dd3d4753b89407c0c9653f343eb6cfef5085"
+    },
+    {
+      "scene_id": "SYS_EXT_004_05_M3",
+      "target_candidate_id": "fsd50k_dev_169136",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:TiAmIsTiAm",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "3b455b0a808a5336fb07f583f58960701bb0d242287bec576411e6f69054cbc6"
+    },
+    {
+      "scene_id": "SYS_EXT_004_05_P3",
+      "target_candidate_id": "fsd50k_dev_169136",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:TiAmIsTiAm",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "499993c132312e822b475650dfbaef00275aca63e28b91e680e42b86bec433b1"
+    },
+    {
+      "scene_id": "SYS_EXT_004_06_M3",
+      "target_candidate_id": "fsd50k_dev_169136",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:TiAmIsTiAm",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "4f07ae9b741df1ed6abd8157489ed1c8354407a8c0f64b2a1f597b3a5d4fef64"
+    },
+    {
+      "scene_id": "SYS_EXT_004_06_P3",
+      "target_candidate_id": "fsd50k_dev_169136",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:TiAmIsTiAm",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "ec974dd21f8f3f30978454f3c762ce3dcecc24f3ba3555c9f2a929f9c8bd59ae"
+    },
+    {
+      "scene_id": "SYS_EXT_005_01_M3",
+      "target_candidate_id": "fsd50k_dev_425588",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Soundholder",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "4522313579e966e41ef12b0b81caec4ce26bc1adb4f14466511b6e826b5012b8"
+    },
+    {
+      "scene_id": "SYS_EXT_005_01_P3",
+      "target_candidate_id": "fsd50k_dev_425588",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Soundholder",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "44493c002974d48c92ef3c478fc2034904f9bc07f765a29fa971d28fa3672c8b"
+    },
+    {
+      "scene_id": "SYS_EXT_005_02_M3",
+      "target_candidate_id": "fsd50k_dev_425588",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Soundholder",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "22e69f50c2bed27468e93834ed09a5fe08786ee75aaa4200fc746ddbc87e6b21"
+    },
+    {
+      "scene_id": "SYS_EXT_005_02_P3",
+      "target_candidate_id": "fsd50k_dev_425588",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Soundholder",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "1111f06bddc6b06a71cf17e39f3a4c9e6940d86b6b07365d3472b645d23515c1"
+    },
+    {
+      "scene_id": "SYS_EXT_005_03_M3",
+      "target_candidate_id": "fsd50k_dev_425588",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Soundholder",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "057d89b2ab9c83178bd13e6de213e9c37fde30a4b5aacab61da99e8a9d6fe83d"
+    },
+    {
+      "scene_id": "SYS_EXT_005_03_P3",
+      "target_candidate_id": "fsd50k_dev_425588",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Soundholder",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "50e94fc904bd67bbbd1d0d112cbd6555abc270802a128af5985efc7076c5ef00"
+    },
+    {
+      "scene_id": "SYS_EXT_005_04_M3",
+      "target_candidate_id": "fsd50k_dev_425588",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Soundholder",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "e7df6c930d4dca002542c885487c5a5b97505b59027b8f9250cebd854cdcd9e6"
+    },
+    {
+      "scene_id": "SYS_EXT_005_04_P3",
+      "target_candidate_id": "fsd50k_dev_425588",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Soundholder",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "df50218f24cef9f65ed38f1fa70978c24af5b054c5402b3bca367d6d2ed429e3"
+    },
+    {
+      "scene_id": "SYS_EXT_005_05_M3",
+      "target_candidate_id": "fsd50k_dev_425588",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Soundholder",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "dedb336eb069f783982df16fef539f0ea8b2f1959dd065002ac428644ba91a1b"
+    },
+    {
+      "scene_id": "SYS_EXT_005_05_P3",
+      "target_candidate_id": "fsd50k_dev_425588",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Soundholder",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "7c156f3abe9cfbc6e77477325e986822547b56f13515bc400c2759cef81315fd"
+    },
+    {
+      "scene_id": "SYS_EXT_005_06_M3",
+      "target_candidate_id": "fsd50k_dev_425588",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Soundholder",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "db56ed5e10ad29c5d352b0d957f740b73f4520264a4cf8322ab683b1fd5679f8"
+    },
+    {
+      "scene_id": "SYS_EXT_005_06_P3",
+      "target_candidate_id": "fsd50k_dev_425588",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Soundholder",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "130a00b9ea2eb1f7d6a252d9661e9addbb6acdef90627aa84917aca53724f942"
+    },
+    {
+      "scene_id": "SYS_EXT_006_01_M3",
+      "target_candidate_id": "fsd50k_dev_431739",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Stefan021",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "6eb4dc9648f9c03edc3af346f3231a3be865fe89c6aa17efeb21dfb61f25918d"
+    },
+    {
+      "scene_id": "SYS_EXT_006_01_P3",
+      "target_candidate_id": "fsd50k_dev_431739",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Stefan021",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "343c96ecf9ded0fe0e73bc86bfeb7926f44c559be85af97f859c0ca99e5c93fe"
+    },
+    {
+      "scene_id": "SYS_EXT_006_02_M3",
+      "target_candidate_id": "fsd50k_dev_431739",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Stefan021",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "ee77261df0097914d6dfb5d336cc7f5a4f6c6859f7831ed1586cfcaa834fbcd1"
+    },
+    {
+      "scene_id": "SYS_EXT_006_02_P3",
+      "target_candidate_id": "fsd50k_dev_431739",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Stefan021",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "ef3a5641eb269d4f8bcf6554e3f2c2dac997c5798345216ec91615de72a02d7b"
+    },
+    {
+      "scene_id": "SYS_EXT_006_03_M3",
+      "target_candidate_id": "fsd50k_dev_431739",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Stefan021",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "c796b23cbb439d7bf475ea1ed659360283f478aed19f2caa0a5949cc261877ad"
+    },
+    {
+      "scene_id": "SYS_EXT_006_03_P3",
+      "target_candidate_id": "fsd50k_dev_431739",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Stefan021",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "8990a73a0c75e27de6b03a40f1e3057a9dfc793869be15879a387bc99adc1af3"
+    },
+    {
+      "scene_id": "SYS_EXT_006_04_M3",
+      "target_candidate_id": "fsd50k_dev_431739",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Stefan021",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "27b2cdabbc0573ca1245450a18753f6eb322f2cbacbe1031dc1ae05b3ea82ad0"
+    },
+    {
+      "scene_id": "SYS_EXT_006_04_P3",
+      "target_candidate_id": "fsd50k_dev_431739",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Stefan021",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "59b5770bb8eaba0095e398efef3e40cc67aa5e2cce900c182ffd69f4180c4f85"
+    },
+    {
+      "scene_id": "SYS_EXT_006_05_M3",
+      "target_candidate_id": "fsd50k_dev_431739",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Stefan021",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "4fc6f99f8dc36bdf65399cf0badb39038b1f986f0e2e56dd30cbd38e4a6222ee"
+    },
+    {
+      "scene_id": "SYS_EXT_006_05_P3",
+      "target_candidate_id": "fsd50k_dev_431739",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Stefan021",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "11692896fa4e13bac02ca7cf7b38d7488f502fecabacbcc23c7ae0278c73885a"
+    },
+    {
+      "scene_id": "SYS_EXT_006_06_M3",
+      "target_candidate_id": "fsd50k_dev_431739",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Stefan021",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "3cf738677b53e759ef5aed70f205db292b02c52311785c62925d93c1880e92e7"
+    },
+    {
+      "scene_id": "SYS_EXT_006_06_P3",
+      "target_candidate_id": "fsd50k_dev_431739",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Stefan021",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "048433735f9f10cd040fe0c930b3f120607d256c32c9025c9048320ac48ad32c"
+    },
+    {
+      "scene_id": "SYS_EXT_007_01_M3",
+      "target_candidate_id": "fsd50k_eval_135429",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:OTBTechno",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "6c01ffa334013c3239ee190bf2b878797f878daff0f2925fd127f0e5919ad958"
+    },
+    {
+      "scene_id": "SYS_EXT_007_01_P3",
+      "target_candidate_id": "fsd50k_eval_135429",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:OTBTechno",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "63d8593475dfd79b83cf3aa83d685e8a164509a240154ba86a3cd50c02d097bc"
+    },
+    {
+      "scene_id": "SYS_EXT_007_02_M3",
+      "target_candidate_id": "fsd50k_eval_135429",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:OTBTechno",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "93f51992ff72b59cf88c556e052f58fbf1ff66d5e2ca25e83fe9a106ebe79155"
+    },
+    {
+      "scene_id": "SYS_EXT_007_02_P3",
+      "target_candidate_id": "fsd50k_eval_135429",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:OTBTechno",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "4ad0dbf9eae9b8a1f0911b5a714fa430312e77b4e867acecc89365f7f256f9ee"
+    },
+    {
+      "scene_id": "SYS_EXT_007_03_M3",
+      "target_candidate_id": "fsd50k_eval_135429",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:OTBTechno",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "d638cef0dc920635e7b7e98df9a94212b9d3406622cad44ef742683511888570"
+    },
+    {
+      "scene_id": "SYS_EXT_007_03_P3",
+      "target_candidate_id": "fsd50k_eval_135429",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:OTBTechno",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "02be871170c0d608bc81d15575d30c2b20a20ab49e21af3fb34919f6c7da594c"
+    },
+    {
+      "scene_id": "SYS_EXT_007_04_M3",
+      "target_candidate_id": "fsd50k_eval_135429",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:OTBTechno",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "174e9fd0f46ac2ca625022b8c05af3557ecb2084f9efd9e155d52f2bdb388fe4"
+    },
+    {
+      "scene_id": "SYS_EXT_007_04_P3",
+      "target_candidate_id": "fsd50k_eval_135429",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:OTBTechno",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "d29847bee4c92c2edef8f0546099936e7de92d495829b015cde8cd15d938f19a"
+    },
+    {
+      "scene_id": "SYS_EXT_007_05_M3",
+      "target_candidate_id": "fsd50k_eval_135429",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:OTBTechno",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "0e01fa5e2ad53912e1a5af0255c1a716f62aafd2ed7007565a0eddb66777078b"
+    },
+    {
+      "scene_id": "SYS_EXT_007_05_P3",
+      "target_candidate_id": "fsd50k_eval_135429",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:OTBTechno",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "9bec8ec48b2fff723450204d3260733b61d4fb18c424d9cb26c050669f4a355c"
+    },
+    {
+      "scene_id": "SYS_EXT_007_06_M3",
+      "target_candidate_id": "fsd50k_eval_135429",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:OTBTechno",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "1f67826e67ea13c7e8c821153e2b0b44def60764e155ad046ac26aff2154c898"
+    },
+    {
+      "scene_id": "SYS_EXT_007_06_P3",
+      "target_candidate_id": "fsd50k_eval_135429",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:OTBTechno",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "bd0dbf9bcd72ed362cba4cd1f2840e9ea18807091d65fd2dd7895242c73bd4cd"
+    },
+    {
+      "scene_id": "SYS_EXT_008_01_M3",
+      "target_candidate_id": "fsd50k_eval_154790",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:jpkweli",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "4081bd4d073ed3d388653fc7f9c78dfbececbf319c865fbced047e2b9489324d"
+    },
+    {
+      "scene_id": "SYS_EXT_008_01_P3",
+      "target_candidate_id": "fsd50k_eval_154790",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:jpkweli",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "b30089a8f4ff9cdd6d755b2593581992a51268d98ed67eb09a82c52de1b596e7"
+    },
+    {
+      "scene_id": "SYS_EXT_008_02_M3",
+      "target_candidate_id": "fsd50k_eval_154790",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:jpkweli",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "12cc8b16707b7a2de4374a47d4b39032f528a4e0a20ce502b1ad331a59eca8b9"
+    },
+    {
+      "scene_id": "SYS_EXT_008_02_P3",
+      "target_candidate_id": "fsd50k_eval_154790",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:jpkweli",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "927a28f889c5c50e56fbfbd93936bcd4abffaf3ad9a7f253dd3399a8d0047ef2"
+    },
+    {
+      "scene_id": "SYS_EXT_008_03_M3",
+      "target_candidate_id": "fsd50k_eval_154790",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:jpkweli",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "929537c256bac4befe694349413ea9dadc89a42e02b7c8d4ac2d893c72d83634"
+    },
+    {
+      "scene_id": "SYS_EXT_008_03_P3",
+      "target_candidate_id": "fsd50k_eval_154790",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:jpkweli",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "703ed45618fdc664eb89a8c814514d8662c37d7d0f404d3c95c827b9d4f252da"
+    },
+    {
+      "scene_id": "SYS_EXT_008_04_M3",
+      "target_candidate_id": "fsd50k_eval_154790",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:jpkweli",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "26ccadc8b787f791ec378101bddc0a73093ba0be28aa3b6379839993fd8e57bd"
+    },
+    {
+      "scene_id": "SYS_EXT_008_04_P3",
+      "target_candidate_id": "fsd50k_eval_154790",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:jpkweli",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "d45a0ec64e67b504a20501d53ede74f1c6d8f12c026447bcc8d39898b138d0a2"
+    },
+    {
+      "scene_id": "SYS_EXT_008_05_M3",
+      "target_candidate_id": "fsd50k_eval_154790",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:jpkweli",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "fd3c09296acf2fa6b2db84ae0bdfb9f7f9b99436369f8d4b1953781ff276ee93"
+    },
+    {
+      "scene_id": "SYS_EXT_008_05_P3",
+      "target_candidate_id": "fsd50k_eval_154790",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:jpkweli",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "50c39ebc0511e363ff5ce952b92a335fd4570ed934a8bafc60dc38102eac6208"
+    },
+    {
+      "scene_id": "SYS_EXT_008_06_M3",
+      "target_candidate_id": "fsd50k_eval_154790",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:jpkweli",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "117d8b9e7ae87008f6e13e1e7a58d7bfe6c03e1ceca8c936f9f4fa488a077d11"
+    },
+    {
+      "scene_id": "SYS_EXT_008_06_P3",
+      "target_candidate_id": "fsd50k_eval_154790",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:jpkweli",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "c9b77f000e37da1d0be83d097b28d9d528078a04552f1205fbeaea8a57a7d704"
+    },
+    {
+      "scene_id": "SYS_EXT_009_01_M3",
+      "target_candidate_id": "fsd50k_eval_18341",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:jppi_Stu",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "1783f1b30ba159352c3b8411452cf93ca76178f8529047ab9ce6e1e66e3250f5"
+    },
+    {
+      "scene_id": "SYS_EXT_009_01_P3",
+      "target_candidate_id": "fsd50k_eval_18341",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:jppi_Stu",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "5c7cd06f971f90faad27c99713f80fe8dc1663ec2aa674758ca5ee0634455d6e"
+    },
+    {
+      "scene_id": "SYS_EXT_009_02_M3",
+      "target_candidate_id": "fsd50k_eval_18341",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:jppi_Stu",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "e5be402e5bb0ad212b8c0ab8af3dd99920f016208a25203d323df688eee6c454"
+    },
+    {
+      "scene_id": "SYS_EXT_009_02_P3",
+      "target_candidate_id": "fsd50k_eval_18341",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:jppi_Stu",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "89630ef02764394c4cd2a5f34840ea58ad253e432e4c68eb4c32d6228b8e465e"
+    },
+    {
+      "scene_id": "SYS_EXT_009_03_M3",
+      "target_candidate_id": "fsd50k_eval_18341",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:jppi_Stu",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "6c48978a720a74552d8876b5ab18e3f359092fcc457dcc4a96833cba1c49c16f"
+    },
+    {
+      "scene_id": "SYS_EXT_009_03_P3",
+      "target_candidate_id": "fsd50k_eval_18341",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:jppi_Stu",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "61b37daed6512ee5821f7d439f4ae5c3658cd28418bc2a5a46e889c2be65ac65"
+    },
+    {
+      "scene_id": "SYS_EXT_009_04_M3",
+      "target_candidate_id": "fsd50k_eval_18341",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:jppi_Stu",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "f49a8859c22393e97ab760dab4215e03858a14a797c7c63219c623b576012a16"
+    },
+    {
+      "scene_id": "SYS_EXT_009_04_P3",
+      "target_candidate_id": "fsd50k_eval_18341",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:jppi_Stu",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "f8d9ee48192122799fbc5ffe7a67f7b58564f68a64519a6368864e94aa2d398f"
+    },
+    {
+      "scene_id": "SYS_EXT_009_05_M3",
+      "target_candidate_id": "fsd50k_eval_18341",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:jppi_Stu",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "9bb30f75db707dbe2b74fdd273c184d09909e15ded85dc3719e6ca1a2a13c3ba"
+    },
+    {
+      "scene_id": "SYS_EXT_009_05_P3",
+      "target_candidate_id": "fsd50k_eval_18341",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:jppi_Stu",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "fe0d39eb252d1fefe66da8d9e8049237def08ee8555d8fce352fbe5c2cc662e9"
+    },
+    {
+      "scene_id": "SYS_EXT_009_06_M3",
+      "target_candidate_id": "fsd50k_eval_18341",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:jppi_Stu",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "f0655654bb363f1aec3d0a438c7558340a63b3fcf43b1f406b6f097f6c99138f"
+    },
+    {
+      "scene_id": "SYS_EXT_009_06_P3",
+      "target_candidate_id": "fsd50k_eval_18341",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:jppi_Stu",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "92d6268c9c37f90e570eec7df85f6b07b390d5bb333af67c97c2a26d9443d4e5"
+    },
+    {
+      "scene_id": "SYS_EXT_010_01_M3",
+      "target_candidate_id": "fsd50k_eval_213567",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Woodylein",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "1d02cd465ec30d38858b24d31f676929e26f825f5aefd7a5b4003c2c8a1f7e15"
+    },
+    {
+      "scene_id": "SYS_EXT_010_01_P3",
+      "target_candidate_id": "fsd50k_eval_213567",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Woodylein",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "ee4bbcfb28746f118a9347bd8c0ed748bc14068710d199ab350c6320fa85e7c1"
+    },
+    {
+      "scene_id": "SYS_EXT_010_02_M3",
+      "target_candidate_id": "fsd50k_eval_213567",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Woodylein",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "8c21ec220c8476d6d123fe49c05a6ccd9c926b8757bd200fc993dafa92515e1e"
+    },
+    {
+      "scene_id": "SYS_EXT_010_02_P3",
+      "target_candidate_id": "fsd50k_eval_213567",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Woodylein",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "022e79405c9e3603c92e1bda0687369505e559c38fa33c284a242086bb62bcf7"
+    },
+    {
+      "scene_id": "SYS_EXT_010_03_M3",
+      "target_candidate_id": "fsd50k_eval_213567",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Woodylein",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "723449bbaef630048129e3cec690fa848635578924addbd8595329898ff43deb"
+    },
+    {
+      "scene_id": "SYS_EXT_010_03_P3",
+      "target_candidate_id": "fsd50k_eval_213567",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Woodylein",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "cea9fc9c5e3c586f957cdadf62540287e6803eb1e570ae4e705d42f1b312ba67"
+    },
+    {
+      "scene_id": "SYS_EXT_010_04_M3",
+      "target_candidate_id": "fsd50k_eval_213567",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Woodylein",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "be31769b02ec2eb22a96b025edfe286e8cd08d52564013c2cad5274b2a617212"
+    },
+    {
+      "scene_id": "SYS_EXT_010_04_P3",
+      "target_candidate_id": "fsd50k_eval_213567",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Woodylein",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "28170e040fd278c30744fc9dc2bea6cbe968fd025debfc852643758da6a3e7f3"
+    },
+    {
+      "scene_id": "SYS_EXT_010_05_M3",
+      "target_candidate_id": "fsd50k_eval_213567",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Woodylein",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "2bf61c4070bd7831545a0aadd62927915328960a0d558ff7fc7fd0bbbcd21a70"
+    },
+    {
+      "scene_id": "SYS_EXT_010_05_P3",
+      "target_candidate_id": "fsd50k_eval_213567",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Woodylein",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "d473275d7f7395837c932c6a6046e8ba94a35508f2da3576b47247617eab7c82"
+    },
+    {
+      "scene_id": "SYS_EXT_010_06_M3",
+      "target_candidate_id": "fsd50k_eval_213567",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Woodylein",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "ce478ec3270c3a554ab3720093122e6dff89dec2b128ea589858c54aff0b9fd4"
+    },
+    {
+      "scene_id": "SYS_EXT_010_06_P3",
+      "target_candidate_id": "fsd50k_eval_213567",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Woodylein",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "4f3dd2c1129e013017ed10f1716be717f0bfea7ea5d81a057602cfef9de2f0aa"
+    },
+    {
+      "scene_id": "SYS_EXT_011_01_M3",
+      "target_candidate_id": "fsd50k_eval_249575",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:PhilllChabbb",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "51797bd9a6172ab8bacc99cbd552900f805bcf3a85315676adf3b2d9b8e76639"
+    },
+    {
+      "scene_id": "SYS_EXT_011_01_P3",
+      "target_candidate_id": "fsd50k_eval_249575",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:PhilllChabbb",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "08525e6a0a0d49d57d2f6efd664b50a446fc9c709546f972371b8cff31761a91"
+    },
+    {
+      "scene_id": "SYS_EXT_011_02_M3",
+      "target_candidate_id": "fsd50k_eval_249575",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:PhilllChabbb",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "55527c407845400f606400d78f45c58ee8862bcb37446226a2c50b46a05ddb7a"
+    },
+    {
+      "scene_id": "SYS_EXT_011_02_P3",
+      "target_candidate_id": "fsd50k_eval_249575",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:PhilllChabbb",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "0e459378b0eb985fd0cfa4992aa055c903bbd26256c77ddb259d2e335a6735b9"
+    },
+    {
+      "scene_id": "SYS_EXT_011_03_M3",
+      "target_candidate_id": "fsd50k_eval_249575",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:PhilllChabbb",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "2c7ab3e8866fae55a35790e3941ff0517d2847104111c928500e88fa90c1300f"
+    },
+    {
+      "scene_id": "SYS_EXT_011_03_P3",
+      "target_candidate_id": "fsd50k_eval_249575",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:PhilllChabbb",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "f31713948d6851741eccfd459a453b89d463c9a9155cab62b1acdc1fe72bfb83"
+    },
+    {
+      "scene_id": "SYS_EXT_011_04_M3",
+      "target_candidate_id": "fsd50k_eval_249575",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:PhilllChabbb",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "0420a8b4dd22b472f136a1687add9bdfd69501025d34306f2f82ad0f906c7231"
+    },
+    {
+      "scene_id": "SYS_EXT_011_04_P3",
+      "target_candidate_id": "fsd50k_eval_249575",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:PhilllChabbb",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "30d08e7b853f9f01a2fc666ba0afcb0511fafd5c61809c3b1b51ffa9346b5e4a"
+    },
+    {
+      "scene_id": "SYS_EXT_011_05_M3",
+      "target_candidate_id": "fsd50k_eval_249575",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:PhilllChabbb",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "7e598a79723ac467f6aa15c7b85b63cbb4464318ba12bbaa88a509e3c8b51e75"
+    },
+    {
+      "scene_id": "SYS_EXT_011_05_P3",
+      "target_candidate_id": "fsd50k_eval_249575",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:PhilllChabbb",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "2f109178151cb2462d11ce847441e3fb57266ed7f42de6c427602e97cf7fca95"
+    },
+    {
+      "scene_id": "SYS_EXT_011_06_M3",
+      "target_candidate_id": "fsd50k_eval_249575",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:PhilllChabbb",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "5d7fcdabeac20a0bddfc09d345966d7c7e2e9363d5678c9c3ef944320fb6b0d2"
+    },
+    {
+      "scene_id": "SYS_EXT_011_06_P3",
+      "target_candidate_id": "fsd50k_eval_249575",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:PhilllChabbb",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "84a460e4ec958994ab7279c25993c969aa693a5152f4fc51e07d64e7eb77f874"
+    },
+    {
+      "scene_id": "SYS_EXT_012_01_M3",
+      "target_candidate_id": "fsd50k_eval_266099",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:wjtaylor",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "2c8e98ace4a035af6ae7b45c58bf12f8ce05a5057ba7b9834384922b2ebd7684"
+    },
+    {
+      "scene_id": "SYS_EXT_012_01_P3",
+      "target_candidate_id": "fsd50k_eval_266099",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:wjtaylor",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "2c503dadf11b6c88c49932076f6ba3e845c1e75a541407a7388c44e96ad5d2b2"
+    },
+    {
+      "scene_id": "SYS_EXT_012_02_M3",
+      "target_candidate_id": "fsd50k_eval_266099",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:wjtaylor",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "57e9082e1c6f6186f7efaea188e07dd5d96dceb79881e3939c74f07397f83798"
+    },
+    {
+      "scene_id": "SYS_EXT_012_02_P3",
+      "target_candidate_id": "fsd50k_eval_266099",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:wjtaylor",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "32f1ea64452666afdcab52aaf4d574d291b15fba17a146d7039dcc91ca98e209"
+    },
+    {
+      "scene_id": "SYS_EXT_012_03_M3",
+      "target_candidate_id": "fsd50k_eval_266099",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:wjtaylor",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "f048bf16ef824131c8666906ff8d1cf73797b2af05f4838b1913fcde2a04d23f"
+    },
+    {
+      "scene_id": "SYS_EXT_012_03_P3",
+      "target_candidate_id": "fsd50k_eval_266099",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:wjtaylor",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "29431a6b356289211fb4f4906e4723b63fc89322d94f1c0bb9c8cc988fd055d1"
+    },
+    {
+      "scene_id": "SYS_EXT_012_04_M3",
+      "target_candidate_id": "fsd50k_eval_266099",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:wjtaylor",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "804ebb4d87d37e98e70bb4ab68649c0512e62592d3dc10e0e2e6f8f94e7e130a"
+    },
+    {
+      "scene_id": "SYS_EXT_012_04_P3",
+      "target_candidate_id": "fsd50k_eval_266099",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:wjtaylor",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "2f4d9d9b844d2c5cf40032d319454bd8db0c14ceb1f212deb19528986805b5a7"
+    },
+    {
+      "scene_id": "SYS_EXT_012_05_M3",
+      "target_candidate_id": "fsd50k_eval_266099",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:wjtaylor",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "2c425b43cd77d774b8a717c6c703c7ae2ff287ee6f8a6c62e4194d3987f5a00d"
+    },
+    {
+      "scene_id": "SYS_EXT_012_05_P3",
+      "target_candidate_id": "fsd50k_eval_266099",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:wjtaylor",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "808749d6efc39589fc6317c93c9449ca151e60377ece39c1aa67d7bbf77c5372"
+    },
+    {
+      "scene_id": "SYS_EXT_012_06_M3",
+      "target_candidate_id": "fsd50k_eval_266099",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:wjtaylor",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "28b3ace4e3c470eba3c90ee56900ad2d323fc8f82b6f0dd07d3739a6e4c83d34"
+    },
+    {
+      "scene_id": "SYS_EXT_012_06_P3",
+      "target_candidate_id": "fsd50k_eval_266099",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:wjtaylor",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "af789daa00433670cede0f2e6cf56cb5a34fbe6971c2dbbfa40b2148e6427e3c"
+    },
+    {
+      "scene_id": "SYS_EXT_013_01_M3",
+      "target_candidate_id": "fsd50k_eval_328097",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:KeeganRichard",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "b62d832692d32b5e15200fa21111c0b623fcba16030c9b5f6149296c4a77262c"
+    },
+    {
+      "scene_id": "SYS_EXT_013_01_P3",
+      "target_candidate_id": "fsd50k_eval_328097",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:KeeganRichard",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "3689ed4af31a01bab11ef155b4dacb3db0e5306897573d5daf1f7a1f1dd44d7d"
+    },
+    {
+      "scene_id": "SYS_EXT_013_02_M3",
+      "target_candidate_id": "fsd50k_eval_328097",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:KeeganRichard",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "4a4dd87fa85d5adc5c63f846607889cf5e89ce62e49e3fee1c59eb40fc1e4eea"
+    },
+    {
+      "scene_id": "SYS_EXT_013_02_P3",
+      "target_candidate_id": "fsd50k_eval_328097",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:KeeganRichard",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "5ece535b3106936676593ab9e75145557817f5edbf492ae1b32846bedf4cda7b"
+    },
+    {
+      "scene_id": "SYS_EXT_013_03_M3",
+      "target_candidate_id": "fsd50k_eval_328097",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:KeeganRichard",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "eb99d9a390116a3f19bc5564b6b2e4621ea46f869d620f618e4bcfb7539bf33f"
+    },
+    {
+      "scene_id": "SYS_EXT_013_03_P3",
+      "target_candidate_id": "fsd50k_eval_328097",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:KeeganRichard",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "21141f03d247815ce2a3fe11d54e7cb6c6d66455731d79d7db743894371b432e"
+    },
+    {
+      "scene_id": "SYS_EXT_013_04_M3",
+      "target_candidate_id": "fsd50k_eval_328097",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:KeeganRichard",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "5013abf85a326543a3547f6c3cb4fc5761e5f365634a1e729f23a37651c2e133"
+    },
+    {
+      "scene_id": "SYS_EXT_013_04_P3",
+      "target_candidate_id": "fsd50k_eval_328097",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:KeeganRichard",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "f83ee959a54a1c3f9a5d935b03a239fcdd15ad4c4af6da3b52941201e4bc6b30"
+    },
+    {
+      "scene_id": "SYS_EXT_013_05_M3",
+      "target_candidate_id": "fsd50k_eval_328097",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:KeeganRichard",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "4e25f19aacfc9147e612666faf885765df19a20e3f5a7e354c5ee34accd7fdfd"
+    },
+    {
+      "scene_id": "SYS_EXT_013_05_P3",
+      "target_candidate_id": "fsd50k_eval_328097",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:KeeganRichard",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "d3900ccf51e4fb981e40cb20100c4ef5627033b4734c3d3b23562b99920376d6"
+    },
+    {
+      "scene_id": "SYS_EXT_013_06_M3",
+      "target_candidate_id": "fsd50k_eval_328097",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:KeeganRichard",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "6af62727c7a45fd88884518fea44d4a72ecbb0c1af750e5e577412d9616bf4ee"
+    },
+    {
+      "scene_id": "SYS_EXT_013_06_P3",
+      "target_candidate_id": "fsd50k_eval_328097",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:KeeganRichard",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "a2a17b18b3fae7e07abde51cd6512db069abf977ea615d7da0f34f6a9d32cd46"
+    },
+    {
+      "scene_id": "SYS_EXT_014_01_M3",
+      "target_candidate_id": "fsd50k_eval_328908",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Jeanet_Henning",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "3dfda6f92fad8b7e5c2aafb67e45421203eb2e6101922e6a12a00a805d28bb69"
+    },
+    {
+      "scene_id": "SYS_EXT_014_01_P3",
+      "target_candidate_id": "fsd50k_eval_328908",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Jeanet_Henning",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "7bfdff515ba8fb4f1732d29e45f61e20f67f611b9818b787570b25c0c49ebaaf"
+    },
+    {
+      "scene_id": "SYS_EXT_014_02_M3",
+      "target_candidate_id": "fsd50k_eval_328908",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Jeanet_Henning",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "a503adf9858e32aa7e38c2dcbbebbc626f55e079e5337c212af13731529079e6"
+    },
+    {
+      "scene_id": "SYS_EXT_014_02_P3",
+      "target_candidate_id": "fsd50k_eval_328908",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Jeanet_Henning",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "29f57b426f6e5345145fb500f001297ded8ed76d0c99119aa4f1b2b8fec809e2"
+    },
+    {
+      "scene_id": "SYS_EXT_014_03_M3",
+      "target_candidate_id": "fsd50k_eval_328908",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Jeanet_Henning",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "7bf44925bf34003aecc13e654602bd76c0e941ae801d5b34f38cc0619444a875"
+    },
+    {
+      "scene_id": "SYS_EXT_014_03_P3",
+      "target_candidate_id": "fsd50k_eval_328908",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Jeanet_Henning",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "78b553d4529eef1412d44530e9f58ac802f3c0689fdf3aad3bf45304ad591997"
+    },
+    {
+      "scene_id": "SYS_EXT_014_04_M3",
+      "target_candidate_id": "fsd50k_eval_328908",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Jeanet_Henning",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "fce37eb5753efaf54fb7bc7f19c6f009177587cfc8ab752486bf69cf49d4f270"
+    },
+    {
+      "scene_id": "SYS_EXT_014_04_P3",
+      "target_candidate_id": "fsd50k_eval_328908",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Jeanet_Henning",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "ff6c85b6b0a5f6b8c1787cf67d2a4bc5bd2dd84face5925df8387864e0c3f9d4"
+    },
+    {
+      "scene_id": "SYS_EXT_014_05_M3",
+      "target_candidate_id": "fsd50k_eval_328908",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Jeanet_Henning",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "16fabbfb24ed742698c83cf11f0e461a96581b7017c9294dc536bd8a9c742566"
+    },
+    {
+      "scene_id": "SYS_EXT_014_05_P3",
+      "target_candidate_id": "fsd50k_eval_328908",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Jeanet_Henning",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "e1d5933d312c9fe82d25362fa3f28ec3a7781d961df5ee5b4336f53734b58e62"
+    },
+    {
+      "scene_id": "SYS_EXT_014_06_M3",
+      "target_candidate_id": "fsd50k_eval_328908",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Jeanet_Henning",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "55fe3ef9e1a6fd64d5dd0e54913cb3fb5166de9ffaddf5867495dec53f01e83c"
+    },
+    {
+      "scene_id": "SYS_EXT_014_06_P3",
+      "target_candidate_id": "fsd50k_eval_328908",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Jeanet_Henning",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "251470236fe6482dd9c239007f52d913cca14baea4e7be0b348826839686db78"
+    },
+    {
+      "scene_id": "SYS_EXT_015_01_M3",
+      "target_candidate_id": "fsd50k_eval_365578",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:ShanayGroen",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "a6c9ac395521fe891f970ce5139374aa7db0f77d5a74221aeb971afc56ddb2ee"
+    },
+    {
+      "scene_id": "SYS_EXT_015_01_P3",
+      "target_candidate_id": "fsd50k_eval_365578",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:ShanayGroen",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "ddcd02ba0f72020d7f0b32594c12bd07da2dda3de3300904f3812de74cc8de99"
+    },
+    {
+      "scene_id": "SYS_EXT_015_02_M3",
+      "target_candidate_id": "fsd50k_eval_365578",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:ShanayGroen",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "abaa913afe438ea939af8298b843113a83b4ad81c91da1af558246cf3c2755b8"
+    },
+    {
+      "scene_id": "SYS_EXT_015_02_P3",
+      "target_candidate_id": "fsd50k_eval_365578",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:ShanayGroen",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "e65a081af41d1638f8ef39747d9ed309b6234fb57e7e04f4e9b5271023b4f27b"
+    },
+    {
+      "scene_id": "SYS_EXT_015_03_M3",
+      "target_candidate_id": "fsd50k_eval_365578",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:ShanayGroen",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "d819eb1be90167d8f5fae7cd7882b4bc1ee27289468b7a65f4e3eaa2703a1dc5"
+    },
+    {
+      "scene_id": "SYS_EXT_015_03_P3",
+      "target_candidate_id": "fsd50k_eval_365578",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:ShanayGroen",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "6d6738f72bd1c149639198d908b20ad498fdcba7c97b1dbb5aa153472d3381d1"
+    },
+    {
+      "scene_id": "SYS_EXT_015_04_M3",
+      "target_candidate_id": "fsd50k_eval_365578",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:ShanayGroen",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "38303dba98adb0131af5aa746fcf86ba8a263dd7475f1af91a344fb5dd510faa"
+    },
+    {
+      "scene_id": "SYS_EXT_015_04_P3",
+      "target_candidate_id": "fsd50k_eval_365578",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:ShanayGroen",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "98fd727d772d829936219384a005cddd420e8493812fc5223acac4c0a2b271d4"
+    },
+    {
+      "scene_id": "SYS_EXT_015_05_M3",
+      "target_candidate_id": "fsd50k_eval_365578",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:ShanayGroen",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "3cef0c3a41ee67d1cbbd7b1993f749a230e5ce7979d5354b8521eea30af83c09"
+    },
+    {
+      "scene_id": "SYS_EXT_015_05_P3",
+      "target_candidate_id": "fsd50k_eval_365578",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:ShanayGroen",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "e3289fcc5ea8af507acc8a109958d31b02b8e71d0dbb5fec2b52cd014bafd9c1"
+    },
+    {
+      "scene_id": "SYS_EXT_015_06_M3",
+      "target_candidate_id": "fsd50k_eval_365578",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:ShanayGroen",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "4c5b81dcbd5e68109bd15bf9683d1df782bf805aab43063cdcce55e2c48d85cf"
+    },
+    {
+      "scene_id": "SYS_EXT_015_06_P3",
+      "target_candidate_id": "fsd50k_eval_365578",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:ShanayGroen",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "b7855f7e3928c55c2d88553581373badd34be41ed93806ecb373b5bfdaeb0bd5"
+    },
+    {
+      "scene_id": "SYS_EXT_016_01_M3",
+      "target_candidate_id": "fsd50k_eval_378655",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:13FPanska_Ecerova_Katerina",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "a0c5a77db6632e77dfef9b0202aee7a57d36c6b0495e0dcfec7a5397af8c57a4"
+    },
+    {
+      "scene_id": "SYS_EXT_016_01_P3",
+      "target_candidate_id": "fsd50k_eval_378655",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:13FPanska_Ecerova_Katerina",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "2b8e8f47694d80c65d80f6ebd33a9d10e258b64433a3274d39a8fc9203081dc5"
+    },
+    {
+      "scene_id": "SYS_EXT_016_02_M3",
+      "target_candidate_id": "fsd50k_eval_378655",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:13FPanska_Ecerova_Katerina",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "b538bfdb424e6a1a8cc55f55883e7aecd658f17cb4af4de7bb1ccc60950ed563"
+    },
+    {
+      "scene_id": "SYS_EXT_016_02_P3",
+      "target_candidate_id": "fsd50k_eval_378655",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:13FPanska_Ecerova_Katerina",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "c05110571f7923e2d4fe1de7975c3d31f61dc738c9b27fb6b7f24804435ee218"
+    },
+    {
+      "scene_id": "SYS_EXT_016_03_M3",
+      "target_candidate_id": "fsd50k_eval_378655",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:13FPanska_Ecerova_Katerina",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "67c4cef760882e6104d4d45325d1e5b86324385c0059b8e576e12181141aad9b"
+    },
+    {
+      "scene_id": "SYS_EXT_016_03_P3",
+      "target_candidate_id": "fsd50k_eval_378655",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:13FPanska_Ecerova_Katerina",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "f2b09c59dac68c9cf61c027657aa3709ab2ca736e9b47693cafb7a2869ae66fa"
+    },
+    {
+      "scene_id": "SYS_EXT_016_04_M3",
+      "target_candidate_id": "fsd50k_eval_378655",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:13FPanska_Ecerova_Katerina",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "89696c258adfd2afaabc7a8427128fbeb20a23ebabf7975e6153292387f58228"
+    },
+    {
+      "scene_id": "SYS_EXT_016_04_P3",
+      "target_candidate_id": "fsd50k_eval_378655",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:13FPanska_Ecerova_Katerina",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "39eac65d903b3b2f64ab26c5f21c7e18eff395f51270553e5cd6be7ca46ddd95"
+    },
+    {
+      "scene_id": "SYS_EXT_016_05_M3",
+      "target_candidate_id": "fsd50k_eval_378655",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:13FPanska_Ecerova_Katerina",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "0ced17084371edcdbeb9115fa145bb8e4013cb08c19ca1425deffd1330bacc67"
+    },
+    {
+      "scene_id": "SYS_EXT_016_05_P3",
+      "target_candidate_id": "fsd50k_eval_378655",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:13FPanska_Ecerova_Katerina",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "af8e24efa986b0ab1d07e08f870c629a1be100175dc7ec9f4088d64c309d15ef"
+    },
+    {
+      "scene_id": "SYS_EXT_016_06_M3",
+      "target_candidate_id": "fsd50k_eval_378655",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:13FPanska_Ecerova_Katerina",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "f6b6234c99ae6a9cb5360e53b397422daeda2476ee9ee06802a208c29c7915f6"
+    },
+    {
+      "scene_id": "SYS_EXT_016_06_P3",
+      "target_candidate_id": "fsd50k_eval_378655",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:13FPanska_Ecerova_Katerina",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "f1d0c6b3d8988e78c897744044932f93499d3009b8ffeb631b608ca054852ebd"
+    },
+    {
+      "scene_id": "SYS_EXT_017_01_M3",
+      "target_candidate_id": "fsd50k_eval_386774",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:ken788",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "22934e7b935177de9c00069f52848162a7242f9bdb636d7f8115f96b5866776e"
+    },
+    {
+      "scene_id": "SYS_EXT_017_01_P3",
+      "target_candidate_id": "fsd50k_eval_386774",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:ken788",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "2494fdb49a98ed4386acaf489e427b5b00f547c38fdf382b836bf637b6fa9c99"
+    },
+    {
+      "scene_id": "SYS_EXT_017_02_M3",
+      "target_candidate_id": "fsd50k_eval_386774",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:ken788",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "6d4264064309d3591007ffafeefac45685528e67a2c9fc2056267a82d60edecd"
+    },
+    {
+      "scene_id": "SYS_EXT_017_02_P3",
+      "target_candidate_id": "fsd50k_eval_386774",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:ken788",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "e65f4c5dfcee38036b98cb2175954fa321e9302f227fa0cb220f0715089f5759"
+    },
+    {
+      "scene_id": "SYS_EXT_017_03_M3",
+      "target_candidate_id": "fsd50k_eval_386774",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:ken788",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "72cbb50d0b3118919026f597339212fd3996b005cdb1afa4d92952037490d130"
+    },
+    {
+      "scene_id": "SYS_EXT_017_03_P3",
+      "target_candidate_id": "fsd50k_eval_386774",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:ken788",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "68b00c5dfd20020c42dbb5b87a6d31cac3d4703203cf0983cccf7ee1a70af220"
+    },
+    {
+      "scene_id": "SYS_EXT_017_04_M3",
+      "target_candidate_id": "fsd50k_eval_386774",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:ken788",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "4297e5478b98fb78f0c80b37ad9055901fe4f707780e84fd5d7c8ec5b28c87f8"
+    },
+    {
+      "scene_id": "SYS_EXT_017_04_P3",
+      "target_candidate_id": "fsd50k_eval_386774",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:ken788",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "0e561ec3916dc036972338219e8b22a1b5fa60dd4b88ae4308ed91302501d8db"
+    },
+    {
+      "scene_id": "SYS_EXT_017_05_M3",
+      "target_candidate_id": "fsd50k_eval_386774",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:ken788",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "e23181a3a35fa67d5a68231202fec047fbdbad74c41694669758471c1d6d5585"
+    },
+    {
+      "scene_id": "SYS_EXT_017_05_P3",
+      "target_candidate_id": "fsd50k_eval_386774",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:ken788",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "6a93ad5acc35f03bcb02864c1975577675042e6a6b4d3c640e8efcf7c3b38c78"
+    },
+    {
+      "scene_id": "SYS_EXT_017_06_M3",
+      "target_candidate_id": "fsd50k_eval_386774",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:ken788",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "7da741502cf68666ed2fe789fa2e943b1e00e68072f4e59b51e85e07f0eb937a"
+    },
+    {
+      "scene_id": "SYS_EXT_017_06_P3",
+      "target_candidate_id": "fsd50k_eval_386774",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:ken788",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "3672731c386620c90821ea4bec3a6b22f101bcca39c6e109b98b0987fae0c22f"
+    },
+    {
+      "scene_id": "SYS_EXT_018_01_M3",
+      "target_candidate_id": "fsd50k_eval_389755",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:buzbe20",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "9dd5993d2878598a87356f1870ce2890b797b0c39859b7ed94c56d28442d642c"
+    },
+    {
+      "scene_id": "SYS_EXT_018_01_P3",
+      "target_candidate_id": "fsd50k_eval_389755",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:buzbe20",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "b57baf64f9bc27cd1f4bafecbada0fa969491d4ef0fb056784aa5be70e0f9429"
+    },
+    {
+      "scene_id": "SYS_EXT_018_02_M3",
+      "target_candidate_id": "fsd50k_eval_389755",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:buzbe20",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "aa3bde549e913f13b47dd375643859e7a8c43f6e1f93b510e87d72fe57a6205e"
+    },
+    {
+      "scene_id": "SYS_EXT_018_02_P3",
+      "target_candidate_id": "fsd50k_eval_389755",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:buzbe20",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "2ce3fd4c1fdc2ad56e75b4703ce4034f7afec07b63a6619dc00806d1bb52130a"
+    },
+    {
+      "scene_id": "SYS_EXT_018_03_M3",
+      "target_candidate_id": "fsd50k_eval_389755",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:buzbe20",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "dd5aa8e0d16c20f6eddfd2eec670abad2debc6496932802db89c856f97f10ba8"
+    },
+    {
+      "scene_id": "SYS_EXT_018_03_P3",
+      "target_candidate_id": "fsd50k_eval_389755",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:buzbe20",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "524233a654089af240fc9ff11e39507d98c455e0b16f3b3f2cbde0a90681cc6c"
+    },
+    {
+      "scene_id": "SYS_EXT_018_04_M3",
+      "target_candidate_id": "fsd50k_eval_389755",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:buzbe20",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "c882ce66f8077423d76147dafb356396920c8a98b0eeed6daef006b19eb66673"
+    },
+    {
+      "scene_id": "SYS_EXT_018_04_P3",
+      "target_candidate_id": "fsd50k_eval_389755",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:buzbe20",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "678a9bdd09b51087cbd11995f98d4105aeaf876a163deb651e3279a7ab2d1776"
+    },
+    {
+      "scene_id": "SYS_EXT_018_05_M3",
+      "target_candidate_id": "fsd50k_eval_389755",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:buzbe20",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "01ea5b2c8903bf8c6e7c0701a5d67a45f0039b12d0923a05c65972d89acb199b"
+    },
+    {
+      "scene_id": "SYS_EXT_018_05_P3",
+      "target_candidate_id": "fsd50k_eval_389755",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:buzbe20",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "ad8eea48297dc492725e2c7e7735b84781ac591e86da2c30cad0a4fb1fc06a6b"
+    },
+    {
+      "scene_id": "SYS_EXT_018_06_M3",
+      "target_candidate_id": "fsd50k_eval_389755",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:buzbe20",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "d67841bd2beaf26dab3c800e7e8505a281075bfc8ac2bc840394bb7a4958b4d0"
+    },
+    {
+      "scene_id": "SYS_EXT_018_06_P3",
+      "target_candidate_id": "fsd50k_eval_389755",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:buzbe20",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "5722e91f0f2b56efb62fd109b44318bcfc785d7a7ddfedeb5da1c7a841d1bbb8"
+    },
+    {
+      "scene_id": "SYS_EXT_019_01_M3",
+      "target_candidate_id": "fsd50k_eval_396463",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Jedo",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "be3bf5fb5245df24cd1024732ee9106f95a3a1a0135fc80dd04c4474588bfb3d"
+    },
+    {
+      "scene_id": "SYS_EXT_019_01_P3",
+      "target_candidate_id": "fsd50k_eval_396463",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Jedo",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "6199ce657d10286243da5ddde9b545a4a7b3e03492d49aab8d6c959476308a73"
+    },
+    {
+      "scene_id": "SYS_EXT_019_02_M3",
+      "target_candidate_id": "fsd50k_eval_396463",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Jedo",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "b7cf06ffb28721df174a701c8f8fc3a5c45954726141df94f7e9da6593ed5af0"
+    },
+    {
+      "scene_id": "SYS_EXT_019_02_P3",
+      "target_candidate_id": "fsd50k_eval_396463",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Jedo",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "af0c227fbd6aa6bbdc8a349ccd3ae335a1b98e57a4c38e09f43216e1eaa60bc5"
+    },
+    {
+      "scene_id": "SYS_EXT_019_03_M3",
+      "target_candidate_id": "fsd50k_eval_396463",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Jedo",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "7bd71603e0a9f05ad0f8b536629d679349ff51c76f02f63b0b92feb46503f24a"
+    },
+    {
+      "scene_id": "SYS_EXT_019_03_P3",
+      "target_candidate_id": "fsd50k_eval_396463",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Jedo",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "8addd662499353b34ea24a55c08444c3745b150315ebf5f3994745782580169e"
+    },
+    {
+      "scene_id": "SYS_EXT_019_04_M3",
+      "target_candidate_id": "fsd50k_eval_396463",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Jedo",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "73d211712566399f290cda57b7136e7fad20c306244b8db506cfcfe695fca1bd"
+    },
+    {
+      "scene_id": "SYS_EXT_019_04_P3",
+      "target_candidate_id": "fsd50k_eval_396463",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Jedo",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "ee995e23ff970d79668c86183e2a82b33c36f1cb1937c432c7161545eafa5fa7"
+    },
+    {
+      "scene_id": "SYS_EXT_019_05_M3",
+      "target_candidate_id": "fsd50k_eval_396463",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Jedo",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "e06986263deed9e00ef05af71c36994a8eef5eb86c305851e161ff2f153beb92"
+    },
+    {
+      "scene_id": "SYS_EXT_019_05_P3",
+      "target_candidate_id": "fsd50k_eval_396463",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Jedo",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "d0806e1ba000a4a09a7d115a5cd9c9f9bd01d67b92ae419537701751c16e36de"
+    },
+    {
+      "scene_id": "SYS_EXT_019_06_M3",
+      "target_candidate_id": "fsd50k_eval_396463",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Jedo",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "23fa0e6aca05775b68a600a181922081789231152a285b42cd72850a419e1570"
+    },
+    {
+      "scene_id": "SYS_EXT_019_06_P3",
+      "target_candidate_id": "fsd50k_eval_396463",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:Jedo",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "59c531294b016e1811d988f612da6af34cd9c02f72537bc19c7738ea204cb8ff"
+    },
+    {
+      "scene_id": "SYS_EXT_020_01_M3",
+      "target_candidate_id": "fsd50k_eval_413550",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:forfie",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "d51279c98a5cfaea2112cc21caae83370bf9f3c86d555c281bfa92d96556a39a"
+    },
+    {
+      "scene_id": "SYS_EXT_020_01_P3",
+      "target_candidate_id": "fsd50k_eval_413550",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:forfie",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "560b9d4cabc8a3da7640e27ef554e686f6fce01e4185af5b0705180367e59488"
+    },
+    {
+      "scene_id": "SYS_EXT_020_02_M3",
+      "target_candidate_id": "fsd50k_eval_413550",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:forfie",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "464314be14e519a67788aad6b16c206b7678c457a361b7d246f615fd32aedd06"
+    },
+    {
+      "scene_id": "SYS_EXT_020_02_P3",
+      "target_candidate_id": "fsd50k_eval_413550",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:forfie",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "bd094aa9ed289ffac8924d91db4e40dc7a80496a4eedc61b6d550289bc7041b5"
+    },
+    {
+      "scene_id": "SYS_EXT_020_03_M3",
+      "target_candidate_id": "fsd50k_eval_413550",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:forfie",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "ab3420af29e779b56c45e23eb3b60afbde8375963a1f8b73c9e8d52e0009baea"
+    },
+    {
+      "scene_id": "SYS_EXT_020_03_P3",
+      "target_candidate_id": "fsd50k_eval_413550",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:forfie",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "bc5a856f61969961e4e01cd875394ff1a9d334ae3b5e396e159b011e5786cfcd"
+    },
+    {
+      "scene_id": "SYS_EXT_020_04_M3",
+      "target_candidate_id": "fsd50k_eval_413550",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:forfie",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "ba8ef71d368c22e631da32c76e758d609c42a83c5394fddd3fee515f7be868b0"
+    },
+    {
+      "scene_id": "SYS_EXT_020_04_P3",
+      "target_candidate_id": "fsd50k_eval_413550",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:forfie",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "ff83eaece54056f0d649b988b9050fbb03e2f11db928b57d745a55b642129a82"
+    },
+    {
+      "scene_id": "SYS_EXT_020_05_M3",
+      "target_candidate_id": "fsd50k_eval_413550",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:forfie",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "4d5e11abc3e13585ac8159e89079d803e38cf6597b2fede08414397b961a9f63"
+    },
+    {
+      "scene_id": "SYS_EXT_020_05_P3",
+      "target_candidate_id": "fsd50k_eval_413550",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:forfie",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "4ec712f5f96bc0fe4ca8eb6e9287221fc9096272eaadf0b1669b5ad5b42500fb"
+    },
+    {
+      "scene_id": "SYS_EXT_020_06_M3",
+      "target_candidate_id": "fsd50k_eval_413550",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:forfie",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "aa66e5b2047ad880a88e12e29ea2ed55ce7248474606e494e5629ecdeafae139"
+    },
+    {
+      "scene_id": "SYS_EXT_020_06_P3",
+      "target_candidate_id": "fsd50k_eval_413550",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:forfie",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "1f9e17d4137074cee534b7c105f945e88d531cf8ed4977154e7329245707a629"
+    },
+    {
+      "scene_id": "SYS_EXT_021_01_M3",
+      "target_candidate_id": "fsd50k_eval_48228",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:slothrop",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "b9fef9a9a5bd4a6dd516e281f2aa514bee899dcdd437cbcc47367496adb40698"
+    },
+    {
+      "scene_id": "SYS_EXT_021_01_P3",
+      "target_candidate_id": "fsd50k_eval_48228",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:slothrop",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "35c707e47094f2530d7ed078b3fecb38e15dad872f569db3692696bf635c14a0"
+    },
+    {
+      "scene_id": "SYS_EXT_021_02_M3",
+      "target_candidate_id": "fsd50k_eval_48228",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:slothrop",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "4e8123904a2795f666ea6a458a23b06898c47bcecbbc23dae8eb8a9881b515ac"
+    },
+    {
+      "scene_id": "SYS_EXT_021_02_P3",
+      "target_candidate_id": "fsd50k_eval_48228",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:slothrop",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "712fbd3cc4bbf48532728d060cae6ce8797fd27a11ff473d073be16c7954d095"
+    },
+    {
+      "scene_id": "SYS_EXT_021_03_M3",
+      "target_candidate_id": "fsd50k_eval_48228",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:slothrop",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "543fc06e816f7d3c81b68769f4047e6db2fd42faf7420d3ea2b54c947dade2f5"
+    },
+    {
+      "scene_id": "SYS_EXT_021_03_P3",
+      "target_candidate_id": "fsd50k_eval_48228",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:slothrop",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "0878532429eace3b53944e19270fdda7c4383cfd17c350a3781c1967788a009f"
+    },
+    {
+      "scene_id": "SYS_EXT_021_04_M3",
+      "target_candidate_id": "fsd50k_eval_48228",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:slothrop",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "d52afbfff11ea2e79d7904cca7fe0343952d0ad0cae8856530ad2f360e813978"
+    },
+    {
+      "scene_id": "SYS_EXT_021_04_P3",
+      "target_candidate_id": "fsd50k_eval_48228",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:slothrop",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "0436566ab7448246b1bbb962f0c1810e115efa255f93fb93184acf9fa4ade63f"
+    },
+    {
+      "scene_id": "SYS_EXT_021_05_M3",
+      "target_candidate_id": "fsd50k_eval_48228",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:slothrop",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "862c7146ce4adc6421a73774e4331d07f8b56fea95c11672d122db8d5a2418f8"
+    },
+    {
+      "scene_id": "SYS_EXT_021_05_P3",
+      "target_candidate_id": "fsd50k_eval_48228",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:slothrop",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "834f7314a39ed8c5b1d3c03f06fbca7f90238bcc34fae01f947dcc109f90ffaf"
+    },
+    {
+      "scene_id": "SYS_EXT_021_06_M3",
+      "target_candidate_id": "fsd50k_eval_48228",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:slothrop",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "ee76a7586c2ef8b57543d756b802fa09b6035fab40640337cfeb5310737bea1f"
+    },
+    {
+      "scene_id": "SYS_EXT_021_06_P3",
+      "target_candidate_id": "fsd50k_eval_48228",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:slothrop",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "00c8e8e37bb6c5a0f47af331447c2cf9851d4d9bd894eb93e0f1a10e45011aee"
+    },
+    {
+      "scene_id": "SYS_EXT_022_01_M3",
+      "target_candidate_id": "fsd50k_eval_65997",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:doobit",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "138e4cf8695c2157813a571364a5d682cb2c67d0e00dff373ee9f42b7c61f9fc"
+    },
+    {
+      "scene_id": "SYS_EXT_022_01_P3",
+      "target_candidate_id": "fsd50k_eval_65997",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:doobit",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "aa2b89c4888f4904c2a3eb9c3a0851fc0b76744f1ae373c08f5b2c17cedb1aae"
+    },
+    {
+      "scene_id": "SYS_EXT_022_02_M3",
+      "target_candidate_id": "fsd50k_eval_65997",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:doobit",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "91fb0c2004fee6ca7e891204e2a396d9f055c4eb939d26c2c74d9021df0f3d3c"
+    },
+    {
+      "scene_id": "SYS_EXT_022_02_P3",
+      "target_candidate_id": "fsd50k_eval_65997",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:doobit",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "8c590b44bd45166ba3ea782d57a41cf51db0ebe48ae4cf67da00702f3d63b66e"
+    },
+    {
+      "scene_id": "SYS_EXT_022_03_M3",
+      "target_candidate_id": "fsd50k_eval_65997",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:doobit",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "afd984513e702b06f3b100eaf2c40ee4678f0f1dbd658cc3be13a24d45898ba1"
+    },
+    {
+      "scene_id": "SYS_EXT_022_03_P3",
+      "target_candidate_id": "fsd50k_eval_65997",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:doobit",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "9ac8301f6a9eebe50576a98d3635382fefe63e23dc1359695a5cf089b7fa796e"
+    },
+    {
+      "scene_id": "SYS_EXT_022_04_M3",
+      "target_candidate_id": "fsd50k_eval_65997",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:doobit",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "6f01cb74c1a9a09f7724a9869600b7a501c197a67f89da05c772318e60e9c0a9"
+    },
+    {
+      "scene_id": "SYS_EXT_022_04_P3",
+      "target_candidate_id": "fsd50k_eval_65997",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:doobit",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "72e2da19c4fe55234d1ee72d31b1cc956c6dc6b84d691c25c1e9cbdc8f33f725"
+    },
+    {
+      "scene_id": "SYS_EXT_022_05_M3",
+      "target_candidate_id": "fsd50k_eval_65997",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:doobit",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "172787d38a30531e23f2223412a7d08db98db4ef1a8f4d49c063299f04c3642b"
+    },
+    {
+      "scene_id": "SYS_EXT_022_05_P3",
+      "target_candidate_id": "fsd50k_eval_65997",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:doobit",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "20d6330f1becf2b716dc7e6f686c2281c0f3f48ddd39f27177619173a33f2e6a"
+    },
+    {
+      "scene_id": "SYS_EXT_022_06_M3",
+      "target_candidate_id": "fsd50k_eval_65997",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:doobit",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "c8fd7c7db7e8dcb678ee53896cd136edea3dc22574a66cea96adcbd61d567118"
+    },
+    {
+      "scene_id": "SYS_EXT_022_06_P3",
+      "target_candidate_id": "fsd50k_eval_65997",
+      "target_class": "chainsaw",
+      "source_group": "fsd50k-uploader:doobit",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "ed11c462563873f55b8b55745bb9ced8407a6f6585e0010046065c7689a50133"
+    },
+    {
+      "scene_id": "SYS_EXT_023_01_M3",
+      "target_candidate_id": "fsd50k_eval_82416",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Vampirella17",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "75944fe081d780ff4c1062f26617442f8fba52d6b32aaf459dd07928f73e548a"
+    },
+    {
+      "scene_id": "SYS_EXT_023_01_P3",
+      "target_candidate_id": "fsd50k_eval_82416",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Vampirella17",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "b0a069848ce64394b2f9559eec55515ffe15928551c937791cf5d949aedd9e74"
+    },
+    {
+      "scene_id": "SYS_EXT_023_02_M3",
+      "target_candidate_id": "fsd50k_eval_82416",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Vampirella17",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "e369ff2f5fa2819d89cf3108362eafa4476c6c78f996a3eacae0ea46e8c0c7fd"
+    },
+    {
+      "scene_id": "SYS_EXT_023_02_P3",
+      "target_candidate_id": "fsd50k_eval_82416",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Vampirella17",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "6e7022c08cefac26b58b6566a4c4d2fa82a81426ba20845a7ef04e121f176b9d"
+    },
+    {
+      "scene_id": "SYS_EXT_023_03_M3",
+      "target_candidate_id": "fsd50k_eval_82416",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Vampirella17",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "ae0d43b1b853a76831aff1ce22d742e9c6a8badf581effb23d7899be3090571f"
+    },
+    {
+      "scene_id": "SYS_EXT_023_03_P3",
+      "target_candidate_id": "fsd50k_eval_82416",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Vampirella17",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "329f3438d29685c3ce79d26933aadb4fbd967a0f93961a377ae0f75e811ba767"
+    },
+    {
+      "scene_id": "SYS_EXT_023_04_M3",
+      "target_candidate_id": "fsd50k_eval_82416",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Vampirella17",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "c1f2ba5fa46a40b2ae73cc9d6f3bb867761114681d730c344214ca2dfdf96c55"
+    },
+    {
+      "scene_id": "SYS_EXT_023_04_P3",
+      "target_candidate_id": "fsd50k_eval_82416",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Vampirella17",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "79dd00c4cf52f42e6f9b2e1c28201e815b41958ba5e511832775af3d9ea8d6d1"
+    },
+    {
+      "scene_id": "SYS_EXT_023_05_M3",
+      "target_candidate_id": "fsd50k_eval_82416",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Vampirella17",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "bfeffc689c6ed3580a0b7bf01168f1b21b23d6ecb2d2d912bf7655f6ef258770"
+    },
+    {
+      "scene_id": "SYS_EXT_023_05_P3",
+      "target_candidate_id": "fsd50k_eval_82416",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Vampirella17",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "621f25a69fa1c85d5c20bafb62d2c5ec3b758e09bf67aa10fb1392a0ea88a935"
+    },
+    {
+      "scene_id": "SYS_EXT_023_06_M3",
+      "target_candidate_id": "fsd50k_eval_82416",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Vampirella17",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "e6a9f2d0030fb3364a62c3071255c67590e448563a73ef38c78c32f347ca0d28"
+    },
+    {
+      "scene_id": "SYS_EXT_023_06_P3",
+      "target_candidate_id": "fsd50k_eval_82416",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:Vampirella17",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "96a06edbfdb1bbb1e341fcc4f8ca531c048b0205a414ba16918644d7166c59ca"
+    },
+    {
+      "scene_id": "SYS_EXT_024_01_M3",
+      "target_candidate_id": "fsd50k_eval_94284",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:higginsdj",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "dbd4bb48cc13eae50d42210a188cb42337f5b485e4dfa013ad8bfc91586ce5b1"
+    },
+    {
+      "scene_id": "SYS_EXT_024_01_P3",
+      "target_candidate_id": "fsd50k_eval_94284",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:higginsdj",
+      "speech_candidate_id": "librispeech_test_clean_1089",
+      "speaker_group": "librispeech:1089",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "d4fe135aceab1a721ac69eae63cfa9d95f534098a398cdc0eddd94035a8c4601"
+    },
+    {
+      "scene_id": "SYS_EXT_024_02_M3",
+      "target_candidate_id": "fsd50k_eval_94284",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:higginsdj",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "37ec53c1026cb3ee52e51ccad375326d09c3c6b915aa2fca47650fae4342b683"
+    },
+    {
+      "scene_id": "SYS_EXT_024_02_P3",
+      "target_candidate_id": "fsd50k_eval_94284",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:higginsdj",
+      "speech_candidate_id": "librispeech_test_clean_1221",
+      "speaker_group": "librispeech:1221",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "c9c72c80a884d451b86080fb1b493259e4b7f6caa0817c93097917eb6e001d9d"
+    },
+    {
+      "scene_id": "SYS_EXT_024_03_M3",
+      "target_candidate_id": "fsd50k_eval_94284",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:higginsdj",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "e4e12ecff3bdd8296818e9a827aa637aeca32373bbf5022c572f9882a89b1e8d"
+    },
+    {
+      "scene_id": "SYS_EXT_024_03_P3",
+      "target_candidate_id": "fsd50k_eval_94284",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:higginsdj",
+      "speech_candidate_id": "librispeech_test_clean_2300",
+      "speaker_group": "librispeech:2300",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "6217ac3c35226c6e1bba0fb0857abcbce261df3733e05c29acd3eeb3654fca12"
+    },
+    {
+      "scene_id": "SYS_EXT_024_04_M3",
+      "target_candidate_id": "fsd50k_eval_94284",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:higginsdj",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "7b1980f758341262398f1b5099b37780aa178747230f59b835a58256ec143324"
+    },
+    {
+      "scene_id": "SYS_EXT_024_04_P3",
+      "target_candidate_id": "fsd50k_eval_94284",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:higginsdj",
+      "speech_candidate_id": "librispeech_test_clean_4446",
+      "speaker_group": "librispeech:4446",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "8c5829d10c1566003ac448b4024a92941d7683e0c6820e6d1131c4400b7954f4"
+    },
+    {
+      "scene_id": "SYS_EXT_024_05_M3",
+      "target_candidate_id": "fsd50k_eval_94284",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:higginsdj",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "c035bebdf9cc69540fdd6882551365577e7271d771cc386b62110a4c541d360f"
+    },
+    {
+      "scene_id": "SYS_EXT_024_05_P3",
+      "target_candidate_id": "fsd50k_eval_94284",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:higginsdj",
+      "speech_candidate_id": "librispeech_test_clean_4970",
+      "speaker_group": "librispeech:4970",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "2ff6f9c2290283011307cd23aa3985bd5213bddf46ffaa608557e4bc35eafa79"
+    },
+    {
+      "scene_id": "SYS_EXT_024_06_M3",
+      "target_candidate_id": "fsd50k_eval_94284",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:higginsdj",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": -3.0,
+      "expected_mix_sha256": "6140ded27fb3dc4da63032c013f2cbcf7d1e42726ddf0d283ebefca8a287b793"
+    },
+    {
+      "scene_id": "SYS_EXT_024_06_P3",
+      "target_candidate_id": "fsd50k_eval_94284",
+      "target_class": "vacuum_cleaner",
+      "source_group": "fsd50k-uploader:higginsdj",
+      "speech_candidate_id": "librispeech_test_clean_6930",
+      "speaker_group": "librispeech:6930",
+      "speech_rms_dbfs": -28.0,
+      "target_relative_db": 3.0,
+      "expected_mix_sha256": "a5f0854fa1eb2e5b3a4aef4c62d0f03d6c49e4e36ed07656bd92f59d1c7c5e05"
+    }
+  ],
+  "human_validation": "original received audit unchanged; no new human reviewers",
+  "scope": "External technical system evaluation with dataset-labelled pseudo-stems; not original confirmatory protocol",
+  "analysis": {
+    "bootstrap": 10000,
+    "seed": 20261117,
+    "target": "one-sided BCa95 lower>0",
+    "protected": "two-sided BCa95 upper<=1 dB",
+    "crossed_sensitivity": "source and speaker independent bootstrap"
+  }
+}

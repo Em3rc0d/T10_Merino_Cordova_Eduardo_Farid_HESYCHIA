@@ -1,0 +1,49 @@
+{
+  "status": "EXECUTED",
+  "correct_minus_permuted_db": {
+    "mean": 0.16539906975870297,
+    "cluster_count": 24,
+    "n_boot": 10000,
+    "seed": 20261119,
+    "percentile_ci95": [
+      -0.5455195148177922,
+      0.8729004379196804
+    ],
+    "percentile_one_sided95": {
+      "lower": -0.4264688543667224,
+      "upper": 0.7592283721878158
+    },
+    "bca_ci95": [
+      -0.5180325862174888,
+      0.8983302205408107
+    ],
+    "bca_one_sided95": {
+      "lower": -0.40585296356545564,
+      "upper": 0.7857320538887094
+    },
+    "bca_diagnostics": {
+      "two_sided_low": {
+        "z0": 0.01855011304703803,
+        "acceleration": 0.00805719126615861,
+        "adjusted_alpha": 0.02918138097981432
+      },
+      "two_sided_high": {
+        "z0": 0.01855011304703803,
+        "acceleration": 0.00805719126615861,
+        "adjusted_alpha": 0.9787767191295874
+      },
+      "one_sided_low": {
+        "z0": 0.01855011304703803,
+        "acceleration": 0.00805719126615861,
+        "adjusted_alpha": 0.056288166697988834
+      },
+      "one_sided_high": {
+        "z0": 0.01855011304703803,
+        "acceleration": 0.00805719126615861,
+        "adjusted_alpha": 0.9558608304761079
+      }
+    }
+  },
+  "criterion_met": false,
+  "scope": "External technical system evaluation with dataset-labelled pseudo-stems; not original confirmatory protocol"
+}
