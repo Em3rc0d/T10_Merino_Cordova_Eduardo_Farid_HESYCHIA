@@ -1,0 +1,13 @@
+{
+  "schema": "hesychia.pi13-kappa.v1",
+  "pairs": 62,
+  "reviewer_column_order": [
+    "reviewer_A",
+    "reviewer_B"
+  ],
+  "observed_agreement": 1.0,
+  "chance_agreement": 1.0,
+  "cohen_kappa": null,
+  "warning": "Undefined: constant paired decisions; coverage is 62, not 93.",
+  "independent_reviews_verified_by_software": false
+}

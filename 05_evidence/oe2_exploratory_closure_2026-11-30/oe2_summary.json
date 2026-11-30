@@ -1,0 +1,288 @@
+{
+  "schema": "hesychia.oe2-exploratory-closure.v1",
+  "status": "CLOSED_EXPLORATORY_REPRODUCIBLE",
+  "confirmatory": false,
+  "fresh_heldout_test": false,
+  "training_or_tuning_performed": false,
+  "model_selection_repeated": false,
+  "scene_count": 48,
+  "methods": [
+    "DSP",
+    "CNN",
+    "ORACLE"
+  ],
+  "thresholds": {
+    "A_target_min_db": 6.0,
+    "A_protected_max_db": 1.0
+  },
+  "summary": {
+    "DSP": {
+      "scenes": 48,
+      "A_target_db": {
+        "n": 48,
+        "mean": 1.1097587875638444,
+        "median": 0.9717233984654456,
+        "q1": 0.8425229617100614,
+        "q3": 1.3604692301500465,
+        "min": 0.28930322764874966,
+        "max": 2.9791702917706724
+      },
+      "A_protected_db": {
+        "n": 48,
+        "mean": 0.46059333028413924,
+        "median": 0.35055219277383187,
+        "q1": 0.2234061352891783,
+        "q3": 0.5998857029019371,
+        "min": 0.06344707957076856,
+        "max": 1.707378147988219
+      },
+      "SI_SDRi_protected_db": {
+        "n": 48,
+        "mean": 0.4706361710312616,
+        "median": 0.4428516333093979,
+        "q1": 0.23170569896126114,
+        "q3": 0.6512324661830826,
+        "min": -0.30373719541679467,
+        "max": 1.2520487877143243
+      },
+      "STOI_delta": {
+        "n": 48,
+        "mean": 0.0052786898802665745,
+        "median": 0.004529744316744966,
+        "q1": 0.0008342291963245319,
+        "q3": 0.009973397635232722,
+        "min": -0.014102351989715545,
+        "max": 0.024164087011247393
+      },
+      "target_ok": 0,
+      "protected_ok": 46,
+      "both_ok": 0
+    },
+    "CNN": {
+      "scenes": 48,
+      "A_target_db": {
+        "n": 48,
+        "mean": 2.4939645597026576,
+        "median": 2.528694564330232,
+        "q1": 1.4015014079692514,
+        "q3": 3.4148574167565346,
+        "min": 0.05397155066706633,
+        "max": 6.269487614297374
+      },
+      "A_protected_db": {
+        "n": 48,
+        "mean": 1.352176534571744,
+        "median": 1.1274722525675742,
+        "q1": 0.6731137920740795,
+        "q3": 1.8997317982844515,
+        "min": 0.0377631811758395,
+        "max": 4.37300747535324
+      },
+      "SI_SDRi_protected_db": {
+        "n": 48,
+        "mean": 0.8068737475586435,
+        "median": 0.5952158836815353,
+        "q1": 0.19291598065535154,
+        "q3": 1.1312442993254455,
+        "min": -1.0871041951373979,
+        "max": 4.098055566325457
+      },
+      "STOI_delta": {
+        "n": 48,
+        "mean": 0.003220459324906408,
+        "median": 0.002089976554410622,
+        "q1": -0.009637939708276755,
+        "q3": 0.014719150160653088,
+        "min": -0.047660249818394895,
+        "max": 0.05434523690753701
+      },
+      "target_ok": 3,
+      "protected_ok": 22,
+      "both_ok": 1
+    },
+    "ORACLE": {
+      "scenes": 48,
+      "A_target_db": {
+        "n": 48,
+        "mean": 9.37749185032065,
+        "median": 9.748121609070392,
+        "q1": 8.42015395409712,
+        "q3": 10.475303067469653,
+        "min": 5.046172219675523,
+        "max": 11.555681447570267
+      },
+      "A_protected_db": {
+        "n": 48,
+        "mean": 1.3681684049471314,
+        "median": 1.1667574553344595,
+        "q1": 0.7986851434262416,
+        "q3": 1.9330216420541464,
+        "min": 0.20209220830480626,
+        "max": 3.474973092925513
+      },
+      "SI_SDRi_protected_db": {
+        "n": 48,
+        "mean": 5.0127045841815745,
+        "median": 5.319561596709771,
+        "q1": 2.7201114325799938,
+        "q3": 7.197585545450545,
+        "min": 0.12215700880093117,
+        "max": 9.42622241651573
+      },
+      "STOI_delta": {
+        "n": 48,
+        "mean": 0.08957811615573041,
+        "median": 0.09527962715454746,
+        "q1": 0.06433818996883912,
+        "q3": 0.11983304468805187,
+        "min": 0.0025036208656178394,
+        "max": 0.17658815911421566
+      },
+      "target_ok": 47,
+      "protected_ok": 19,
+      "both_ok": 18
+    }
+  },
+  "cnn_vs_dsp_exploratory": {
+    "A_target_db": {
+      "group_mean": 1.2005464717596335,
+      "ci95_percentile": [
+        0.5199890325703487,
+        1.9111450144395585
+      ],
+      "groups": 13,
+      "scenes": 48,
+      "bootstrap_replicates": 10000,
+      "seed": 20261130,
+      "scene_difference_summary": {
+        "n": 48,
+        "mean": 1.3842057721388128,
+        "median": 0.9124380723753478,
+        "q1": 0.08156404651752097,
+        "q3": 2.1821268084006045,
+        "min": -0.7904607156821545,
+        "max": 5.736730977382138
+      }
+    },
+    "A_protected_db": {
+      "group_mean": 0.9034649346363643,
+      "ci95_percentile": [
+        0.6034022865125278,
+        1.2603027078548312
+      ],
+      "groups": 5,
+      "scenes": 48,
+      "bootstrap_replicates": 10000,
+      "seed": 20261130,
+      "scene_difference_summary": {
+        "n": 48,
+        "mean": 0.8915832042876047,
+        "median": 0.8342966769499764,
+        "q1": 0.27064919087379047,
+        "q3": 1.4716297362052855,
+        "min": -1.6696149668123796,
+        "max": 4.22645604544811
+      }
+    },
+    "SI_SDRi_protected_db": {
+      "group_mean": 0.4359011646686682,
+      "ci95_percentile": [
+        -0.129380461091892,
+        1.0011827904292283
+      ],
+      "groups": 5,
+      "scenes": 48,
+      "bootstrap_replicates": 10000,
+      "seed": 20261130,
+      "scene_difference_summary": {
+        "n": 48,
+        "mean": 0.3362375765273818,
+        "median": 0.1363202978472315,
+        "q1": -0.2978500361094143,
+        "q3": 0.8707727554610876,
+        "min": -1.519192167608192,
+        "max": 3.9855433904564324
+      }
+    },
+    "STOI_delta": {
+      "group_mean": -0.0016131353539239057,
+      "ci95_percentile": [
+        -0.005568375213260845,
+        0.0023421045054130333
+      ],
+      "groups": 5,
+      "scenes": 48,
+      "bootstrap_replicates": 10000,
+      "seed": 20261130,
+      "scene_difference_summary": {
+        "n": 48,
+        "mean": -0.0020582305553601666,
+        "median": -0.003326835426929242,
+        "q1": -0.016563875572443543,
+        "q3": 0.01385117643585182,
+        "min": -0.06538895286248836,
+        "max": 0.055529515106502614
+      }
+    }
+  },
+  "cnn_minus_oracle_descriptive": {
+    "A_target_db": {
+      "n": 48,
+      "mean": -6.883527290617994,
+      "median": -7.091241768314635,
+      "q1": -8.587350941424381,
+      "q3": -5.692015623705932,
+      "min": -10.312168618399836,
+      "max": -2.1398387317019285
+    },
+    "A_protected_db": {
+      "n": 48,
+      "mean": -0.015991870375387695,
+      "median": -0.05717269084188398,
+      "q1": -0.4968146564352701,
+      "q3": 0.35923890203047526,
+      "min": -3.4372099117496733,
+      "max": 2.4235491449313527
+    },
+    "SI_SDRi_protected_db": {
+      "n": 48,
+      "mean": -4.2058308366229324,
+      "median": -4.682139162323232,
+      "q1": -5.788585134023978,
+      "q3": -1.8370939861131068,
+      "min": -9.602549688265823,
+      "max": 1.547863907140897
+    },
+    "STOI_delta": {
+      "n": 48,
+      "mean": -0.08635765683082401,
+      "median": -0.08968491630288505,
+      "q1": -0.1112861525434008,
+      "q3": -0.060289959103634744,
+      "min": -0.17468540686728073,
+      "max": 0.007260142878456444
+    }
+  },
+  "metric_availability": {
+    "A_target_db": "AVAILABLE_HISTORICAL_ROW_LEVEL",
+    "A_protected_db": "AVAILABLE_HISTORICAL_ROW_LEVEL",
+    "SI_SDRi_protected_db": "AVAILABLE_HISTORICAL_ROW_LEVEL",
+    "STOI": "AVAILABLE_HISTORICAL_ROW_LEVEL",
+    "SNR": "NOT_AVAILABLE_IN_PRESERVED_ROW_LEVEL_ARTIFACT",
+    "PESQ": "NOT_AVAILABLE_IN_PRESERVED_ROW_LEVEL_ARTIFACT"
+  },
+  "provenance": {
+    "source_per_scene_sha256": "ab89b28690bc03f6aa1d0e6db10394dea3a0579be5930302590088f89b5f93d8",
+    "checkpoint_sha256": "c0b34027fe1d4165b062f4145ca7173b3d547cedc39846e17298295e99fb1966",
+    "selection_json_sha256": "78f366450ec8ae026493123ad955286781bcae5afbe3012b5eea325ec6e144d0",
+    "freeze_test_sha256": "f4ae9b9e7a9fa9a56822f75051b2f73d018f53ccc13ec34373faab4af327f8b0",
+    "replication_receipt_sha256": "a9732df015a0116f378f47a81b3452c69448cb2b37a2c5e4bd14f5fc5662d2aa",
+    "protocol_sha256": "91d329b8f5c7cd5ff0b2ee4f422d1a8d99a7640b24497ba611266e3e495fa0d5"
+  },
+  "interpretation_limits": [
+    "Retrospective/exploratory analysis of an already exposed historical test.",
+    "Bootstrap intervals are descriptive/exploratory, not confirmatory inference.",
+    "Oracle IRM is a privileged-reference method and is not part of the CNN-vs-DSP hypothesis.",
+    "No clinical efficacy, physical ANC, or end-to-end latency claim follows from OE2."
+  ]
+}

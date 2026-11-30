@@ -1,0 +1,233 @@
+{
+  "schema": "hesychia.closed-review-snapshot.v1",
+  "collection_status": "CLOSED_BY_RESEARCHER_WITH_NO_FURTHER_LISTENERS",
+  "coverage": {
+    "selected_assets": 93,
+    "reviewer_A": 93,
+    "reviewer_B": 62,
+    "paired": 62,
+    "only_A": 31,
+    "only_B": 0,
+    "saved_reviews": 155,
+    "partial_events_recovered": 0
+  },
+  "reviewer_ids": [
+    "reviewer_A",
+    "reviewer_B"
+  ],
+  "input_sha256": {
+    "A": "aaeed7c6f01ddd82419dd21892b6fca26b23a6594c833cf9a77e0931273d2311",
+    "B": "fa088231bac36c4fc536b4794d4f0b53306c1bd3db7b6fec4f955afa61c426d5",
+    "review_audio_manifest": "4def169171092400828faffd98095ace617f9caae22ab128055e1c5a8126ed76",
+    "historical_manifest": "d92599d376f6a9171526fd97c64b8a0403f1d61349645086609253ac9e368cf6"
+  },
+  "audio_identity": {
+    "historical_canonical_sha256": "e35b8cdd91c015e335dbb6ee6fd652476efefa277f5df164f972910fd93898da",
+    "reviewed_source_canonical_sha256": "394515273a13e6e0fd0c6f13f77bfb13a1c04a5233f001eb6f038aff9ace083f",
+    "same_asset_ids": true,
+    "same_origin_urls": true,
+    "changed_pcm_sha256": 93,
+    "interpretation": "Source-recording audit; not byte-exact verification of the historical processed PCM."
+  },
+  "agreement_by_field": {
+    "review_decision": {
+      "n": 62,
+      "agreements": 62,
+      "disagreements": 0,
+      "observed_agreement": 1.0,
+      "chance_agreement": 1.0,
+      "cohen_kappa": null,
+      "kappa_status": "UNDEFINED_CONSTANT_LABELS",
+      "counts_A": {
+        "eligible": 62
+      },
+      "counts_B": {
+        "eligible": 62
+      }
+    },
+    "purity_judgement": {
+      "n": 62,
+      "agreements": 62,
+      "disagreements": 0,
+      "observed_agreement": 1.0,
+      "chance_agreement": 1.0,
+      "cohen_kappa": null,
+      "kappa_status": "UNDEFINED_CONSTANT_LABELS",
+      "counts_A": {
+        "isolated": 62
+      },
+      "counts_B": {
+        "isolated": 62
+      }
+    },
+    "main_event_audible": {
+      "n": 62,
+      "agreements": 62,
+      "disagreements": 0,
+      "observed_agreement": 1.0,
+      "chance_agreement": 1.0,
+      "cohen_kappa": null,
+      "kappa_status": "UNDEFINED_CONSTANT_LABELS",
+      "counts_A": {
+        "yes": 62
+      },
+      "counts_B": {
+        "yes": 62
+      }
+    },
+    "speech_present": {
+      "n": 62,
+      "agreements": 33,
+      "disagreements": 29,
+      "observed_agreement": 0.532258064516129,
+      "chance_agreement": 0.532258064516129,
+      "cohen_kappa": 0.0,
+      "kappa_status": "ESTIMABLE",
+      "counts_A": {
+        "no": 62
+      },
+      "counts_B": {
+        "no": 33,
+        "yes": 29
+      }
+    },
+    "alarm_present": {
+      "n": 62,
+      "agreements": 55,
+      "disagreements": 7,
+      "observed_agreement": 0.8870967741935484,
+      "chance_agreement": 0.7403746097814776,
+      "cohen_kappa": 0.5651302605210421,
+      "kappa_status": "ESTIMABLE",
+      "counts_A": {
+        "no": 53,
+        "yes": 9
+      },
+      "counts_B": {
+        "yes": 10,
+        "no": 52
+      }
+    }
+  },
+  "annotation_nonisolated": {
+    "A": {
+      "n": 93,
+      "non_isolated": 0,
+      "proportion": 0.0,
+      "nominal_wilson_ci95": [
+        0,
+        0.03966750261173514
+      ]
+    },
+    "B": {
+      "n": 62,
+      "non_isolated": 0,
+      "proportion": 0.0,
+      "nominal_wilson_ci95": [
+        0,
+        0.058344072101372484
+      ]
+    },
+    "definition": "purity_judgement != isolated OR review_decision != eligible",
+    "interpretation": "Describes supplied answers only; not adjudicated contamination or an adjusted stratified/cluster estimate."
+  },
+  "consistency": {
+    "flag_events": 44,
+    "flagged_reviews": 44,
+    "flagged_assets": 41,
+    "paired_assets_with_any_disagreement": 34,
+    "human_adjudication_performed": false
+  },
+  "coverage_by_class": {
+    "chainsaw": {
+      "selected": 12,
+      "A": 12,
+      "B": 10,
+      "paired": 10
+    },
+    "clock_alarm": {
+      "selected": 9,
+      "A": 9,
+      "B": 9,
+      "paired": 9
+    },
+    "rain": {
+      "selected": 9,
+      "A": 9,
+      "B": 4,
+      "paired": 4
+    },
+    "siren": {
+      "selected": 10,
+      "A": 10,
+      "B": 1,
+      "paired": 1
+    },
+    "speech": {
+      "selected": 32,
+      "A": 32,
+      "B": 30,
+      "paired": 30
+    },
+    "vacuum_cleaner": {
+      "selected": 8,
+      "A": 8,
+      "B": 4,
+      "paired": 4
+    },
+    "wind": {
+      "selected": 13,
+      "A": 13,
+      "B": 4,
+      "paired": 4
+    }
+  },
+  "missing_from_B": [
+    "esc50_1-31482-A-42",
+    "esc50_1-51037-A-16",
+    "esc50_1-54958-A-10",
+    "esc50_1-69760-A-16",
+    "esc50_2-106072-A-36",
+    "esc50_2-70052-A-42",
+    "esc50_2-70052-B-42",
+    "esc50_2-87781-A-10",
+    "esc50_3-134699-C-16",
+    "esc50_3-143929-A-10",
+    "esc50_3-51731-A-42",
+    "esc50_3-51731-B-42",
+    "esc50_4-102871-A-42",
+    "esc50_4-121532-A-42",
+    "esc50_4-149294-B-41",
+    "esc50_4-161127-A-10",
+    "esc50_4-163606-A-16",
+    "esc50_4-163609-A-16",
+    "esc50_4-163609-B-16",
+    "esc50_4-180380-A-10",
+    "esc50_4-181999-A-36",
+    "esc50_4-194680-A-36",
+    "esc50_5-117773-A-16",
+    "esc50_5-160551-A-42",
+    "esc50_5-179496-A-16",
+    "esc50_5-179496-B-16",
+    "esc50_5-182007-A-36",
+    "esc50_5-184323-A-42",
+    "esc50_5-222524-A-41",
+    "slr31_1898-145715-0042",
+    "slr31_7859-102519-0037"
+  ],
+  "missing_from_A": [],
+  "protocol_deviations": [
+    "93/62 instead of the planned 93/93 paired reviews",
+    "Decision, purity and main-event labels are constant in the paired subset; kappa is undefined.",
+    "Review audio uses official source recordings/native-rate lossless speech decoding; all historical processed-PCM hashes differ."
+  ],
+  "independent_reviewers_verified_by_software": false,
+  "final_consensus_created": false,
+  "test_unsealing_authorized": false,
+  "limitations": [
+    "B coverage is incomplete and cannot be assumed missing at random.",
+    "Observed decision agreement does not establish acoustic purity or agreement in other questions.",
+    "Flags are automated consistency observations, not replacement human answers.",
+    "The original two-reviewer/93-pair numeric gate is not satisfied; no numeric kappa has been invented."
+  ]
+}
