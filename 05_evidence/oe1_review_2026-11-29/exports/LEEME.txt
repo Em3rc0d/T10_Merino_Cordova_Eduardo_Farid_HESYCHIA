@@ -1,0 +1,13 @@
+HESYCHIA - Resultados de los oyentes
+Cierre: 29/11/2026, hora de Lima.
+
+A: 93 audios. B: 62 audios. Total: 155 revisiones, 62 audios compartidos y 31 con revisión solo de A.
+Los 31 sin registro de B no se han completado por inferencia.
+No existen respuestas parciales recuperadas en este corte.
+
+El Excel contiene Resumen, Comparacion y Originales.
+reviewer_A.csv y reviewer_B.csv conservan exactamente los bytes de la copia cerrada.
+El CSV consolidado contiene una fila por revisión guardada, con los códigos originales.
+comparacion_por_audio.csv contiene una fila por audio y etiquetas en español.
+Las fechas de Comparacion están en Lima; los CSV originales conservan UTC.
+fuentes_sha256.json permite verificar la integridad de las fuentes.

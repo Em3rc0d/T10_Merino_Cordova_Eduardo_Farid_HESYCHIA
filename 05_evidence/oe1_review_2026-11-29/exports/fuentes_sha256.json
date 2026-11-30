@@ -1,0 +1,18 @@
+{
+  "fecha_cierre_lima": "2026-11-29",
+  "snapshot": "oyentes_final_20261129_231253",
+  "originales": {
+    "reviewer_A.csv": "aaeed7c6f01ddd82419dd21892b6fca26b23a6594c833cf9a77e0931273d2311",
+    "reviewer_B.csv": "fa088231bac36c4fc536b4794d4f0b53306c1bd3db7b6fec4f955afa61c426d5"
+  },
+  "manifest_sha256": "4def169171092400828faffd98095ace617f9caae22ab128055e1c5a8126ed76",
+  "cobertura": {
+    "audios": 93,
+    "revisor_A": 93,
+    "revisor_B": 62,
+    "ambos": 62,
+    "solo_A": 31,
+    "revisiones": 155
+  },
+  "parciales_recuperados": 0
+}

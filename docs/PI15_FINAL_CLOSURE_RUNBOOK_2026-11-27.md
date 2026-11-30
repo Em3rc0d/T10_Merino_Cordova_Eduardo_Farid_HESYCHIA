@@ -1,5 +1,7 @@
 # HESYCHIA · runbook final de cierre científico
 
+> **Corte 29/11:** se cerró la participación con A=93 y B=62, y κ de decisión no estimable por categorías constantes. El benchmark Acer ya se ejecutó. Véase [estado y desviaciones](CIERRE_TESIS_2026-11-29.md). Los gates confirmatorios siguientes conservan el protocolo original: no son una petición de nuevos oyentes, no se dan por superados y no autorizan el test con el archivo parcial. Para el cierre descriptivo se usa la evidencia real y se declaran las limitaciones.
+
 Este runbook no abre el test confirmatorio. El orden es obligatorio.
 
 ## Gate A — OE1
@@ -71,3 +73,4 @@ de evidencia; nunca eficacia clínica.
 - Word de tesis actualizado;
 - PPT y video liviano;
 - commit final + tag v1.0-tesis.
+

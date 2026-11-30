@@ -5,6 +5,18 @@
 **Grupo:** B — aporte práctico / software  
 **Asesor:** Daniel Alfonso Quinto Pazce
 
+## Corte de cierre del 29/11/2026
+
+Se archivaron **155 revisiones humanas (A: 93; B: 62)**, con 62 audios compartidos y 31 revisados solo por A. La recolección terminó. κ de la decisión es **no estimable** por etiquetas constantes; existen desacuerdos de voz/alarma e inconsistencias que se reportan sin fabricar consenso. Los oyentes escucharon las mismas fuentes oficiales, pero los hashes difieren de los PCM históricos procesados.
+
+El benchmark local de Acer aporta **1 300 bloques, p95 11,4765 ms y RTF 0,04202054**, únicamente para forward+gain M4 offline. No demuestra streaming físico ni E2E. La campaña confirmatoria OE2 no se ejecutó en este corte.
+
+- [Estado real y qué falta para cerrar la tesis](docs/CIERRE_TESIS_2026-11-29.md)
+- [Auditoría de fuentes, CSV y Excel](05_evidence/oe1_review_2026-11-29/README.md)
+- [Medición Acer y muestras originales](05_evidence/oe3_acer_2026-11-29/README.md)
+
+Los apartados fechados anteriores se conservan como historial; no sustituyen este corte.
+
 ## Consola de sustentación · noviembre 2026
 
 La web incluye **inferencia WAV del candidato entrenado con grabaciones reales**, objetivo aspiradora/motosierra, ALLOW/BLOCK y evidencia por ejecución. La comparación sintética CNN/Oracle se conserva en una sección identificada de ingeniería. La pantalla inicial informa el commit instalado. No implica GO científico ni ejecuta el test reservado.
@@ -265,3 +277,4 @@ Ejemplo, desde `04_build/selective_audio_lab` y **solo con los artefactos reales
 ```bash
 python src/m4_oracle_audit.py --input outputs/m4_real_mixture_oracle_batch/real_mixture_runs.csv --out outputs/m4_oracle_audit
 ```
+

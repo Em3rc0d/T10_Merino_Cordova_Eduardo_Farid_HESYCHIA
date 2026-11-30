@@ -1,0 +1,18 @@
+{
+  "schema": "hesychia.review-snapshot-validation.v1",
+  "python": "3.12.14",
+  "new_unit_tests": {
+    "run": 7,
+    "passed": 7,
+    "command": "python -m unittest discover -s 04_build/selective_audio_lab/experiments/pi13_pi14/tests -v",
+    "scope": "Local staged snapshot, summary math and partial persistence; not model or clinical validation"
+  },
+  "independent_checks": {
+    "existing_pi13_agreement_pairs": 62,
+    "existing_pi13_agreement_cohen_kappa": null,
+    "original_csv_hashes_verified": true,
+    "acer_sample_rows_verified": 1300,
+    "acer_p50_p95_p99_recomputed_from_csv": true
+  },
+  "no_confirmatory_inference_executed": true
+}
